@@ -1,5 +1,11 @@
 # Posting log
 
+## 2026-11-29T00:32:00Z
+
+skip-day: sun
+
+---
+
 ## 2026-11-28T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (bank-hiring-is-a-pipeline, 00:36Z run, dueAt 2026-11-28T04:35:00.000Z). Nothing published this run.
