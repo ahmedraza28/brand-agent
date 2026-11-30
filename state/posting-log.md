@@ -1,5 +1,40 @@
 # Posting log
 
+## 2026-11-30T00:36:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Monday, target 1, remaining 1. Selected Warp dropping its take-home technical assessment (Business Insider 2026-11-28, "An AI startup killed its job interview test because 'everybody was cheating'"). businessinsider.com is not fetchable; verified from a full-text syndicated copy (khanlist.com, fetched: Gabriella Garcia, COO and chief people officer, "We've killed the take-home because everybody was cheating on it"; results looked "absolutely identical"; candidates must use AI in a live technical; starting without a plan is "a pretty big red flag"; final interviews in person, which Garcia said reduces the risk of AI-generated answers over video) plus two summary copies (crayon.net, newsagentdata.com, fetched: "Warp recently scrapped take-home tests", "requires candidates to use AI in live technical interviews"). Headcount, travel cost and the 75-minute figure were on one copy only and are not stated. Angle: a take-home grades a finished piece of work and that no longer shows who made it; CVs and cover letters have the same weakness; watching the work costs live human time, which volume hiring lacks; AI video interviewing is one attempt and is not cheat-proof; recruiter decides. Fresh versus the 09-25 and 10-31 cheating posts (those argued follow-up questions over detectors). Pillar: AI x hiring. Ratios: tool asked for a ployo.ai link; Ployo named with ployo.ai, no stats-pack figure, no competitor. check_facts PASS, no warnings. Image: hands-detail, IMAGE_N=3, candidate 1 kept (all three clean; system PIL broken, used a venv). No firstComment (Buffer rejects it on this plan). Closed on a verdict. Also considered: Huma buys Vouch (Dealroom, thin), IT Brief NZ on non-human interview no-shows (vendor piece), HR Dive willingness-to-learn survey (2026-11-25, would open on borrowed data), Recruiting Brainfood 529.
+
+### li-grading-the-software | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+When every candidate cheats on your hiring test, the test is what failed.
+
+Warp, a New York startup that automates payroll, told Business Insider last week it has dropped its take-home technical assessment. Gabriella Garcia, who runs operations and people there, was blunt about why: "We've killed the take-home because everybody was cheating on it." The submissions had started to look identical.
+
+What they did next interests me more. Candidates now have to use AI, in a live exercise, with an interviewer watching. A year ago that was the offence.
+
+So I don't think the tool was ever the issue. A take-home grades a finished piece of work, and a finished piece of work no longer tells you who made it.
+
+Garcia says her interviewers look for whether someone makes a plan before they start. Going straight into code, even with an agent, is a red flag for them. You can only see that while it's happening.
+
+I'd carry the logic past engineering. A CV is a finished piece of work. So is a cover letter. Most hiring teams still grade both as if the candidate wrote them alone.
+
+My trouble with Warp's fix is that watching costs live human time. Warp runs final interviews in person. That's workable for a few engineering hires. A care provider with a few hundred applicants for one roster can't put a person in a room with each of them.
+
+I build AI video interviewers at Ployo (ployo.ai), which is my attempt at that problem: ask each person about the work, then hand a recruiter the score and the reasons so they decide. It isn't cheat-proof. Garcia's reason for going in person is that answers over video can be AI-generated, and she's right.
+
+If a stage of your process only sees the finished thing, it's grading the software.
+
+#Hiring #Recruiting #TalentAcquisition #AIinHiring #HRTech
+
+**Format:** hands-detail photograph
+**Buffer post id:** 6b0cc4f1fdca5b48941a013c
+**dueAt:** 2026-11-30T05:17:00.000Z
+
+---
+
 ## 2026-11-29T08:31:00Z
 
 skip-day: sun
