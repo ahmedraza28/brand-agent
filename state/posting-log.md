@@ -1,5 +1,44 @@
 # Posting log
 
+## 2026-12-01T00:35:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Tuesday, target 1, remaining 1. Selected Oyster's 2026 Global AI Talent Report finding on the "what have you built with AI" interview question, resurfaced by an Oyster sponsored piece on HR Dive (2026-11-30, fetched: 68% of surveyed HR professionals ask candidates what AI tools, workflows or systems they have personally built; "Among those who ask, 53% say the answer does not affect hiring or pay decisions"; more than 1,000 global HR and People leaders; the piece itself blames the missing rubric) and confirmed against Onrec (2026-10-19, fetched: same 68% and 53%, Prolific survey for Oyster fielded August 2026, US, UK, Canada and Europe). The report is from October; the post names the report and does not call it new. Angle: a question whose answer cannot change the decision is decoration; the question arrived before anyone agreed what a good answer is (marked "my guess"); software forces written criteria first, which also exposes habit questions; criteria make a score readable and overrulable, they do not prove prediction, explicit "I don't have that data". Fresh versus li-grading-the-software (2026-11-30, take-homes) and ai-fluency-is-the-new-signal (2026-07-25). Pillar: state of hiring / interview craft. Ratios: tool asked for a ployo.ai link; Ployo named with ployo.ai, no stats-pack figure, no competitor (Oyster is an employment platform, named as the source only). check_facts PASS with one advisory warning (borrowed_data_only; opener is the opinion, no honest place for one of ours). Image: empty-room, IMAGE_N=3, candidate 1 kept (all three clean; used a venv for Pillow). No firstComment (Buffer rejects it on this plan). Closed on a verdict. Posting window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: ZipRecruiter survey via HR Dive (2026-11-30, AI driving job growth, entry-level share; entry-level ground used 2026-11-21), Colorado AI hiring law compliance piece (Bloomberg Law 2026-11-30, paywalled, and four regulation posts in the last three weeks), HR Leader on ANZ job scam warning (close to li-interview-attack-surface), Edward Jones salary history settlement (HR Dive, off-lane). Google News AI and AU care feeds returned empty, r/recruiting unreadable.
+
+### li-answer-doesnt-count | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+If an interview answer can't change the decision, the question is decoration.
+
+A lot of the hiring teams I talk to added the same one this year. "What have you built with AI?" It sounds current. The candidate has a story ready, and everyone leaves the room feeling the topic got covered.
+
+Then nothing happens to the answer.
+
+Oyster put a number on that in its 2026 Global AI Talent Report. In a survey of more than 1,000 HR and People leaders, 68% said they ask candidates what they have personally built with AI. Of the ones who ask, 53% said the answer does not affect hiring or pay.
+
+So at more than half of the companies asking, the candidate could say almost anything.
+
+I don't read that as bad faith. My guess is the question arrived faster than any agreement on what a good answer sounds like. There's no rubric, so the panel nods, writes "uses AI" in the notes and scores the person on everything else.
+
+I build AI video interviewers at Ployo (ployo.ai), and this is the first thing the software forces on a team. A model can't grade an answer until someone writes down what they're listening for. Which problem did the person pick? Why that one? What changed afterwards?
+
+Writing that down takes an afternoon nobody wants to spend. It also shows up the questions nobody can write criteria for, and those tend to be the ones asked out of habit.
+
+A caveat about my own corner. Criteria make a score readable, and a recruiter can still overrule it. They don't prove the question predicts a good hire. I don't have that data.
+
+Try it on your own interview guide. For each question, name the answer that would move a candidate up or down. If nobody in the room can, cut it.
+
+The candidate prepared for that question. Your panel didn't.
+
+#Hiring #Recruiting #TalentAcquisition #AIinHiring #HRTech
+
+**Format:** empty-room photograph
+**Buffer post id:** 6b0e164e72c127ea56055195
+**dueAt:** 2026-12-01T04:48:00.000Z
+
+---
+
 ## 2026-11-30T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-grading-the-software, 00:36Z run, dueAt 2026-11-30T05:17:00.000Z). Nothing published this run.
