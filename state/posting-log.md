@@ -1,5 +1,40 @@
 # Posting log
 
+## 2026-12-02T00:40:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Wednesday, target 1, remaining 1. Selected the Los Angeles Times / EdSource feature "Trapped in an AI loop: Why recent college grads can't land a human interview" (2026-12-01, latimes.com fetched in full: a recent San José State graduate estimates about 500 applications and "several times" an AI hiring agent determined whether she got a second interview with a human; Jesse Rothstein, director of UC Berkeley's Center for Studies in Higher Education, said employers in a softened market can offload some of the cost of the job search to the job seeker, and that during the Great Recession employers developed a norm of conducting more interviews). Single reported feature with named on-record sources, not a developing story. The graduate is not named in the post; Rothstein is paraphrased, no quotation marks. Angle: an AI interview costs the employer no recruiter time, so nothing rations it any more, while the candidate's cost is unchanged ("my read"); rule: do not send an interview nobody has committed to reading, recruiter reads score and reasons, each person hears back. Fresh versus li-longest-cv (2026-11-21, tenure sort on entry-level roles), li-fast-no-needs-reason (2026-11-19) and same-bias-new-excuse (2026-08-25, referrals); the EdSource piece was passed over on 2026-11-27 for its early-career angle, this post uses the cost-shifting angle instead. Pillar: AI x hiring / founder lens. Ratios: tool asked for a ployo.ai link; Ployo named with ployo.ai and one stats-pack figure (30,000+ AI interviews completed), explicit "I don't have that data" on outcomes, no competitor. check_facts PASS, no warnings. Image: commute, IMAGE_N=3, candidate 2 kept (candidate 1 had garbled signage in the background; system PIL broken, used a venv). No firstComment (Buffer rejects it on this plan). Closed on a verdict. Posting window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: Indeed Hiring Lab October 2026 JOLTS report (2026-12-01, fetched; openings 7.7 million, quits 2.1%, hires 3.4%; thin and a fourth Indeed post in three weeks), EU AI Act 2 December obligations (not hiring-specific, and regulation is over-used this month), Inc. on Greenhouse's 90% figure (covered 2026-11-23), HR Dive on workers using AI feeling like managers (off-lane), MetaDay AI recruiter launch (press release). r/recruiting feed returned empty.
+
+### li-interview-nobody-reads | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+An AI interview costs the employer next to nothing to send. That's the part of my own product I trust least.
+
+When every screen took half an hour of a recruiter's day, the calendar did the rationing. You interviewed the people you might hire, because you couldn't afford to interview anyone else.
+
+Software took that limit away. A company can now invite every applicant to interview. It sounds generous, and I've pitched it as generous.
+
+Then this week I read the Los Angeles Times piece on recent graduates job hunting in the Bay Area. One San José State graduate estimates she has sent about 500 applications in a year. Several times, an AI hiring agent decided whether she got a second interview with a person.
+
+The line I keep going back to came from Jesse Rothstein, who directs UC Berkeley's Center for Studies in Higher Education. When demand for workers is soft, he said, employers can offload some of the cost of the job search onto the job seeker. During the Great Recession that meant more interviews than before.
+
+My read is that AI interviews are how it happens now. The employer no longer spends a recruiter's time on each one. The candidate spends what she always did. She still prepares, and she still gives up the evening.
+
+I build AI video interviewers at Ployo (ployo.ai). We've completed 30,000+ AI interviews, and every one took a candidate's time whether or not the role got filled. I can't tell you how many led to a job. I don't have that data.
+
+So here is the rule I'd put on any team using a tool like mine. Don't send an interview you haven't committed to reading. A recruiter looks at the score and the reasons for each person who finishes, and each person hears back. If you can't staff that, the role isn't ready to open.
+
+An interview nobody reads is unpaid work you asked a stranger to do.
+
+#Hiring #Recruiting #TalentAcquisition #AIinHiring #CandidateExperience
+
+**Format:** commute photograph
+**Buffer post id:** 6b0f67e24d8d8b8a734c9c24
+**dueAt:** 2026-12-02T04:15:00.000Z
+
+---
+
 ## 2026-12-01T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-answer-doesnt-count, 00:35Z run, dueAt 2026-12-01T04:48:00.000Z). Nothing published this run.
