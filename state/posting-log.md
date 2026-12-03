@@ -1,5 +1,44 @@
 # Posting log
 
+## 2026-12-03T00:36:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Thursday, target 1, remaining 1. Selected Goldman Sachs' global head of human capital management Jacqueline Arthur on the firm's Exchanges podcast (Fox Business, Eric Revell, 2026-12-02, fetched: a resume is "probably less predictive of success in this context"; "It's more about your ability to innovate, your agility, your ability to adapt"; "We hire most of our early careers talent through that pipeline", the summer internship, where "we get to see all of these qualities come to light") and confirmed against EconoTimes (2026-12-02, fetched: same quote, notes the claim is limited to AI-changed work and that Goldman has announced no hiring policy change). Internship size and selectivity from Fortune (2026-06-08, fetched: 2026 class about 2,500 interns, selection rate under 1% for the third straight year; applicant count not disclosed, so none is stated). One syndicated copy spells the first name "Jacquelin"; Fox, Fortune and EconoTimes use "Jacqueline". Angle: the doubt about resumes gets applied late, to people the resume already let through; the long look (a summer of watching someone work) goes to fewer than one applicant in a hundred; nobody learns whether the paper was wrong about the rest. The post says outright it does not know how Goldman makes its first cut and does not guess; the paper-sorting claim is about "most companies I sell to". No dunk on Goldman, Arthur is agreed with. Fresh versus li-grading-the-software (2026-11-30, watching costs live human time), li-longest-cv (2026-11-21, tenure sort) and bank-resume-bad-sensor (2026-11-03): this one is about which stage the distrust reaches. Pillar: state of hiring. Ratios: tool asked for a ployo.ai link; Ployo named with ployo.ai and one stats-pack figure (30,000+ AI interviews completed), explicit "I don't have that data" on outcomes, no competitor. check_facts: first draft FAILED borrowed_opener (Goldman inside the first 400 chars with none of our figures); fixed by moving a builder anchor ahead of the news and adding the stats-pack figure, then PASS, no warnings. Image: waiting, IMAGE_N=3, candidate 1 kept (all three clean; used a venv for Pillow). No firstComment (Buffer rejects it on this plan). Closed on a verdict. Posting window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: Monster Job Seeker Bill of Rights Report via HR Dive (2026-12-02, fetched; ghost-job law, no percentages in the piece and would open on borrowed data), Gallup/Lumina on AI and entry-level hiring (third early-career data post in two weeks), Indeed Hiring Lab x WEF training piece (off-lane), House background check bill (HR Dive, off-lane). r/recruiting feed returned empty.
+
+### li-resume-first-cut | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+Everyone has stopped trusting the resume, except at the stage where it decides the most people.
+
+I hear the doubt in most sales calls now. A head of talent tells me the CV has stopped meaning much, that half of them read alike. Then she tells me how the shortlist gets made, and it gets made from CVs.
+
+This week the doubt came from a bigger name. Fox Business reported comments from Jacqueline Arthur, who runs human capital management at Goldman Sachs. On the firm's Exchanges podcast she said a resume is "probably less predictive of success in this context," meaning work that AI is changing. She puts more weight now on agility and on how a person adapts.
+
+I think she's right.
+
+What caught my attention was where Goldman gets to see them. Arthur said the firm hires most of its early-career people through the summer internship, because that is where those qualities show.
+
+A summer of watching someone work is about the best hiring evidence I can think of. Very few people get it. Fortune reported in June that this year's class was about 2,500 interns, and that the selection rate has been under 1% for three years running.
+
+So the long look goes to fewer than one applicant in a hundred. Everyone else got a decision without it.
+
+I don't know how Goldman makes that first cut and I won't guess. I do know how it goes at most companies I sell to. There are a few hundred applicants and one recruiter, so the paper does the sorting. The people who survive it get the careful interviews and the trial shift.
+
+All the doubt about resumes gets applied late, to people the resume already approved. The ones it turned away never get a second kind of look, and nobody finds out whether it was wrong about them.
+
+That first cut is the stage I work on. At Ployo (ployo.ai) we build AI video interviewers so a team can ask every applicant a few real questions before anyone is sorted. A recruiter reads the score and the reasons, then makes the call. We've completed 30,000+ AI interviews. I can't tell you the people it surfaces turn out to be better hires. I don't have that data. They did get looked at.
+
+By the final round, the resume has already made its decision.
+
+#Hiring #Recruiting #TalentAcquisition #AIinHiring #EarlyCareers
+
+**Format:** waiting photograph
+**Buffer post id:** 6b10b981e90419a8ecb01f6b
+**dueAt:** 2026-12-03T04:52:00.000Z
+
+---
+
 ## 2026-12-02T08:32:00Z
 
 target-met: research_per_day=1, already 1 post today (li-interview-nobody-reads, 00:40Z run, dueAt 2026-12-02T04:15:00.000Z). Nothing published this run.
