@@ -1,5 +1,40 @@
 # Posting log
 
+## 2026-12-04T00:37:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Friday, target 1, remaining 1. Selected HireClix 2026 Candidate Experience Survey (Business Wire, 2026-12-03 9:00 AM EST; fetched via FinancialContent and 01net syndications, Business Wire direct 403'd): "a representative consumer survey capturing 1,000 respondents ages 18-65+ across the United States"; 41% "abandoning an application due to length (up from 36% in 2025)". Press release from a vendor, attributed as HireClix's survey; no other figure from it used. Angle: length is not the insult, retyping the CV into boxes is; an interview asks more than a form and Ployo's completion rate is 70%+ (stats pack); "my read" that people spend effort when it is spent on them, flagged as opinion, with the admission that a lazy interview is just a longer form; rule: delete any field the CV already answers. No outcome claim, no comparison of our rate to their 41% (different populations). Fresh versus li-interview-nobody-reads (2026-12-02, cost shifting), li-resume-first-cut (2026-12-03). Pillar: state of hiring / founder lens. Ratios: tool asked for a ployo.ai link; Ployo named with ployo.ai and one stats-pack figure (70%+ completion rate), no competitor. check_facts PASS first try. Image: recruiter-desk archetype (job seeker at kitchen table late), IMAGE_N=3, candidate 1 kept (candidate 2 had mirrored text on the printed CV). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: Lumina/Gallup employer survey via HR Dive (68% prefer a degree even when not required; too close to li-gap-on-the-cv's unwritten-filter angle and passed on 12-03), HiringBranch launch (could not verify the release), Hill Times federal AI test disqualifications (could not verify), Mako 'Mimi' and Joveo AI sourcing launches (press releases), Fast Company on Greenhouse report (covered 11-23). US November jobs report lands 13:30 UTC today, after this run.
+
+### li-retyping-the-cv | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+Cutting your application form in half won't win back as many candidates as you'd hope. The length was never the real insult.
+
+The insult is the retyping. Someone uploads a CV, and then the form asks for the same jobs, the same dates and the same school, one box at a time. Half an evening spent copying out a document they already sent you.
+
+HireClix put a number on the walkaways this week. In their survey of 1,000 US adults, 41% said they had abandoned an application because of its length, up from 36% in 2025.
+
+I believe it. I'd quit too.
+
+What makes me doubt length is the whole story is my own product. At Ployo (ployo.ai) we build AI video interviewers, and an interview asks more of a person than a form does. You have to think on the spot and talk to a camera. Our completion rate is 70%+.
+
+My read, and I could be wrong, is that people will spend effort when the effort is spent on them. A question about how you'd handle a shift going sideways is a chance to be seen. Typing your old job title into a box for the second time is a chance to be filtered out.
+
+That doesn't make our flow good by default. Ask lazy questions and an interview is a longer form with the camera on.
+
+So before anyone cuts fields, I'd go through the form with one test. If a field tells you nothing the CV didn't, delete it. If it does, keep it and say why you're asking.
+
+People will give you an evening. They won't give it to a photocopier.
+
+#Hiring #Recruiting #TalentAcquisition #CandidateExperience #AIinHiring
+
+**Format:** recruiter-desk photograph
+**Buffer post id:** 6b120b1f87adb08dd0abdfab
+**dueAt:** 2026-12-04T04:54:00.000Z
+
+---
+
 ## 2026-12-03T08:32:00Z
 
 target-met: research_per_day=1, already 1 post today (li-resume-first-cut, 00:36Z run, dueAt 2026-12-03T04:52:00.000Z). Nothing published this run.
