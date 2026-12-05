@@ -1,5 +1,42 @@
 # Posting log
 
+## 2026-12-05T00:36:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Saturday, target 1, remaining 1. **Slow day -> bank take** `structure-beats-vibes` (never used). News pass: the only sizeable moment was the November 2026 US jobs report (Indeed Hiring Lab, Laura Ullrich, 2026-12-04, fetched: payrolls -6,000, unemployment 4.0%, 28% of unemployed out 27+ weeks, "highest rate, absent a recession, since 1950"; HR Dive week in review fetched, "Welcome to the new zero"). Passed: its long-term-unemployment angle shipped 2026-11-27 (li-gap-on-the-cv) and openings-vs-hires/experience-filter angles shipped in November, so it would have been a fifth Indeed jobs-data post in a month with no fresh mechanism. Also scanned: HR Dive feed (employees staying longer, Resume Now human skills, EEOC hearing), Google News AI-hiring 48h (mostly medical screening; Metaview CEO interview, not a fact-checked vendor), regulation 7d (EU AI Act 2 Dec obligations, generic), competitor-name 7d query (empty), Recruiting Brainfood (latest 11-29), Bersin (nothing new). Fact verified this run: Sackett, Zhang, Berry & Lievens, "Revisiting Meta-Analytic Estimates of Validity in Personnel Selection", Journal of Applied Psychology (DOI 10.1037/apl0000994), PDF fetched and text extracted: structured interviews "reduced by .09, from .51 to .42"; unstructured "decreased by .19, from .38 to .19"; cognitive ability "from .51 to .31" (supports "finished above cognitive ability tests"). Angle: rubrics lose because they take the expert role away from the interviewer, judgment moves earlier (deciding the questions and what good looks like) rather than disappearing. Distinct from interview-theater (2026-09-01, inter-rater disagreement). Builder anchor generic (demo objection), one stats-pack figure (340,000+ candidate answers graded) with explicit "I don't have that data" on outcomes. Ratios: tool asked for a competitor; none named (no honest comparison context in an evergreen structure take, forcing one would read as an ad); Ployo named + ployo.ai. check_facts: PASS (first two drafts warned unattributed_number on 0.42/0.19; fixed by naming "a paper in the Journal of Applied Psychology"). Image: interview-room, IMAGE_N=3, candidate 1 kept (candidate 2 headline crowded the subject's face). No firstComment (paid plan only). Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT).
+
+### bank-structure-beats-vibes | LinkedIn | LIVE (customScheduled)
+
+**Kind:** bank-take
+
+**Text:**
+Most hiring managers would rather be a good judge of people than run a good process. That preference costs them hires.
+
+The research has said so for decades, and it keeps getting less flattering. In a paper in the Journal of Applied Psychology, Paul Sackett and colleagues went back over the big meta-analyses on how well selection methods predict job performance. Structured interviews came out at a validity of 0.42. The unstructured kind, where the conversation goes wherever the manager takes it, came out at 0.19.
+
+Less than half. Structured interviews also finished above cognitive ability tests.
+
+So why does the freewheeling chat survive? Not ignorance, I think. Most managers have heard some version of this.
+
+My guess is that a rubric takes something away from the interviewer. In an open conversation you get to be the person with the instinct, the one who can read someone in ten minutes. With a rubric you're the person who asks question four and writes down the answer. Nobody brags about that at dinner.
+
+I feel the same pull from the builder's side. At Ployo (ployo.ai) we build AI video interviewers. Every candidate gets the same questions, every answer is scored against the same criteria, and the reasons are written down for a recruiter to read and overrule. When I demo it, almost nobody argues it's less accurate. They ask where the room for judgment went.
+
+The judgment is still there. It moved earlier. You spend it deciding what to ask and what a good answer sounds like, before you've met anyone, instead of in the room after you've already decided whether you like them.
+
+We've graded 340,000+ candidate answers that way. That figure tells you nothing about who turned out to be a good hire, and I don't have that data. It does mean every one of those answers was held to the same bar.
+
+Gut feel is a fine way to pick a restaurant. It's a poor way to decide someone's next job.
+
+#Hiring #Recruiting #TalentAcquisition #StructuredInterviews #AIinHiring
+
+**Format:** interview-room photograph
+**Buffer post id:** 6b135c53440ea3142947bd7b
+**dueAt:** 2026-12-05T04:44:00.000Z
+
+---
+
 ## 2026-12-04T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-retyping-the-cv, 00:37Z run, dueAt 2026-12-04T04:54:00.000Z). Nothing published this run.
