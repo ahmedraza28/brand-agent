@@ -1,5 +1,38 @@
 # Posting log
 
+## 2026-12-07T00:31:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Monday, target 1, remaining 1. Selected Lumina Foundation + Gallup "What Employers Value" study (Gallup, published 2026-12-01, fetched news.gallup.com/poll/716915): 2,500 US employers who make hiring decisions, opt-in web panel, fielded Aug 5-18 2026; communication rated very important by 83% (first), ability to use AI tools last of the skills measured at 30%. Not in ledger (12-04 run passed on the same study's degree finding; this is the skills ranking, a different angle). Angle: the top-ranked skill is screened by a document; communication is also where bias hides (accent, pace, confidence), so define it per job before anyone answers (care-worker example: explaining a medication change to a family member), readable reasons a recruiter can overrule. Not saying how employers actually screen as fact: marked "My read". Ratios: tool asked for a competitor; none named (no honest comparison context, forcing one reads as an ad; second post in a row without, carry it next). Ployo named with one stats-pack figure (30,000+) to avoid a borrowed-data-only post; no ployo.ai link (Ployo at 80%, links on target). check_facts: first draft FAILED unattributed_percentage on 83%/30% (fixed with "In a survey published last week"), then PASS. Image: care-worker, IMAGE_N=3, candidate 2 kept (candidate 1 headline crowded the subject's face). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: Guardian AI arms-race feature (could not fetch/verify), Avature Cortex (SaaStr app of the week, vendor profile), Indeed Nov jobs report (covered 12-05 pass), Recruiting Brainfood 530.
+
+### li-communication-on-paper | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+Employers say communication is the skill they want most in a new hire. Then they screen for it with a document.
+
+In a survey published last week, Lumina Foundation and Gallup asked 2,500 US employers who make hiring decisions what they rate as very important. Communication came first, at 83%. The ability to use AI tools came last of the skills measured, at 30%.
+
+Now hold that next to how the first cut usually works. A CV is written, edited, and these days often polished by the same AI tools those employers ranked last. It shows you whether someone can produce a tidy page. It shows you very little about whether they can explain a roster change to a tired colleague at 6am.
+
+My read: the stage that rejects the most people is measuring the wrong thing.
+
+I build AI video interviewers at Ployo, 30,000+ interviews so far, so of course my answer is to ask a question and listen to the reply. I still think that's right. But the hard part comes after.
+
+Communication is also where bias hides best. Accent, pace, confidence on camera, how much someone sounds like the person scoring them. Score "communicates well" as a vibe and you'll mostly reward people who sound like you, whether the scorer is a manager or a model.
+
+So write down what it means for this job before anyone answers. For a care worker it might be explaining a change in someone's medication to a worried daughter, in plain words, and checking she understood. That's checkable. A recruiter can read the reasons and overrule them.
+
+If communication really is the top skill, it deserves better than a guess made from a PDF.
+
+#Hiring #Recruiting #TalentAcquisition #CandidateAssessment #AIinHiring
+
+**Format:** care-worker photograph
+**Buffer post id:** 6b15ff17e73672f5f7d6567e
+**dueAt:** 2026-12-07T04:39:00.000Z
+
+---
+
 ## 2026-12-06T08:31:00Z
 
 skip-day: sun
