@@ -1,5 +1,38 @@
 # Posting log
 
+## 2026-12-08T00:34:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Tuesday, target 1, remaining 1. Selected Colorado's ADMT rules for AI in employment decisions (Morgan Lewis, 2026-12-03, fetched: Colorado Department of Law adopted rules 2026-11-19; law's requirements begin 2027-01-01; disclosure "within 30 days when covered ADMT materially influences an adverse outcome", must "specifically identify the decision and explain how the ADMT was used, including the role of any human reviewers"; "Generic statements that AI reviewed an individual's information are insufficient"; right to "meaningful human review and reconsideration to the extent commercially reasonable"). Corroborated by Wiley (2026-08-18, fetched: rules effective 2027-01-01, Proposed Rule 7 human review and reconsideration). Surfaced via Forbes headline "Colorado's AI Rules Could Change The Job Rejection Email" (2026-12-07, not fetched, not cited). AU tie: Allens (fetched) confirms Privacy Act ADM transparency obligations commence 10 December 2026. Angle: the letter is easy when reasons exist; the risk is "human review" that never overturns a score; the rule leaves the human gut call unexplained. Distinct from li-say-what-the-software-does (2026-11-26, AU privacy policy duty sits with the employer). Ratios: tool asked for a competitor; none named (no honest comparison context in a regulation take; third post in a row without, carry it next). Ployo named with one stats-pack figure (340,000+), no ployo.ai link (links at 37%). check_facts PASS first try (warn no_link). Image: hands-detail, IMAGE_N=3, candidate 2 kept (candidate 1 had an awkward thumb). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: Fast Company on people trolling AI job interviewers (staged skits, mostly old), Guardian AI arms-race feature (12-06, not fetched), HR Dive train-vs-hire AI skills (12-07), House of HR acquiring AI recruiting tech, HiringBranch launch (press release).
+
+### li-rejection-needs-a-reason | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+Most rejection emails would fail one simple test. Could you tell the candidate why?
+
+From 1 January, in Colorado, some employers will have to.
+
+Colorado's Department of Law adopted rules on 19 November for the state's automated decision-making law. When software materially influences a decision to reject someone, the employer owes that person a disclosure within 30 days. It has to name the decision and explain how the tool was used, including what any human reviewer did. According to a Morgan Lewis summary of the rules, a generic line saying AI reviewed your information won't count. The candidate can also ask for meaningful human review and reconsideration.
+
+Australia's version starts this Thursday, 10 December, through privacy policies rather than letters. A smaller ask, pointed the same way.
+
+I build AI video interviewers at Ployo, so people expect me to grumble about this. I don't. Every answer we score already comes with its reasons in plain words, for a recruiter to read and overrule. We've graded 340,000+ candidate answers like that. Writing the letter is easy when the reasons already exist.
+
+What worries me is the human review part. If the recruiter who "reviews" a rejection has never once overturned the score, the review is a signature. I'd want to know how often my reviewers disagree with the tool before a regulator asks me.
+
+The rule also leaves a gap. A manager who bins a CV in a few seconds owes nobody an explanation. The software has to show its working, and the gut call still doesn't.
+
+A rejection you can't explain was never a good decision. The software just made it visible.
+
+#Hiring #Recruiting #TalentAcquisition #AIinHiring #HRCompliance
+
+**Format:** hands-detail photograph
+**Buffer post id:** 6b1750be47d203cbe2ca11e5
+**dueAt:** 2026-12-08T04:31:00.000Z
+
+---
+
 ## 2026-12-07T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-communication-on-paper, 00:31Z run, dueAt 2026-12-07T04:39:00.000Z). Nothing published this run.
