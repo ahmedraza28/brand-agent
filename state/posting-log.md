@@ -1,5 +1,11 @@
 # Posting log
 
+## 2026-12-09T08:31:00Z
+
+target-met: research_per_day=1, already 1 post today (li-disclose-first, 00:31Z run, dueAt 2026-12-09T05:55:00.000Z). Nothing published this run.
+
+---
+
 ## 2026-12-09T00:31:00Z
 
 spotlight: skipped (disabled). takes: skipped (disabled).
