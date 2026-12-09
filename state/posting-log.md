@@ -1,5 +1,38 @@
 # Posting log
 
+## 2026-12-09T00:31:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Wednesday, target 1, remaining 1. Selected Cielo Talent Benchmark part 2, "AI is everywhere in hiring. Candidate fraud shows where trust breaks down" (GlobeNewswire 2026-12-08 8:33 AM EST; globenewswire.com 403'd, fetched via financialcontent.com syndication, corroborated by wisevoter.com 2026-12-08): 396 enterprise HR leaders at orgs with 2,500+ employees in the US, UK and India, Researchscape International, July 14 to Sept 1 2026, non-random, no margin of error; 32% put the misrepresentation line at real-time interview assistance, 9% at interview prep; 57% fully disclose how they use AI in hiring, 35% share details only if a candidate explicitly asks. Angle: employers want candidate disclosure while a third disclose their own AI only on request; detection only helps once the rule is written down; tell the candidate up front (AI asking, what it listens for, what help is fine, a person makes the call). Distinct from li-rejection-needs-a-reason (12-08, post-decision explanation) and chasing-the-cheat-loses (2026-09, outside 7 days). Ratios: tool asked for a competitor; named Alex and Braintrust with their config/competitors.md "where they win" concession (dedicated identity/fraud checks, further than Ployo has gone), no dunk. Ployo named with one stats-pack figure (30,000+), no ployo.ai link (37%). check_facts PASS first try (warn no_link). Image: waiting, IMAGE_N=3, candidate 3 kept (all three clean; best composition and hands). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: EEOC votes to end EEO-1 (HR Dive 12-08; politically charged, skipped per guardrail 12), Fast Company on AI exit interviews, MIT Sloan on human recruiters' role, Fortune 'the bar is going up' research, Achievers coaching survey, Workable x LinkedIn Hiring Assistant integration.
+
+### li-disclose-first | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+If you want candidates to be honest about their AI use, go first.
+
+Cielo published a survey this week of 396 enterprise HR leaders in the US, UK and India. They don't agree on where a candidate's use of AI becomes misrepresentation. Nearly a third draw the line at real-time help during the interview. Some put it as early as interview prep.
+
+Now the other side of the table. In the same survey, 57% of organisations fully disclose how they use AI in hiring. More than a third share the details only if a candidate explicitly asks.
+
+So the candidate is meant to stay inside a line nobody wrote down, for an employer whose own AI stays quiet unless someone thinks to ask about it.
+
+I build AI video interviewers at Ployo, 30,000+ interviews so far, and I won't pretend fraud is made up. Proxy candidates exist. So does someone reading answers off a second screen. Alex and Braintrust have both built dedicated identity and fraud checks, which is further than we've gone. If impersonation is your biggest risk, look at them seriously.
+
+But a detector only helps once there's a rule to break.
+
+Before the first question, the candidate should know an AI is asking, what it's listening for, which kinds of help are fine, and that a person makes the final call and can overrule the score. Most honest people will stay inside a line they can actually see. The few who don't get much easier to spot.
+
+You can't demand a disclosure you only make when asked.
+
+#Hiring #Recruiting #TalentAcquisition #AIinHiring #CandidateExperience
+
+**Format:** waiting photograph
+**Buffer post id:** 6b18a223b87eb98b6dab5dee
+**dueAt:** 2026-12-09T05:55:00.000Z
+
+---
+
 ## 2026-12-08T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-rejection-needs-a-reason, 00:34Z run, dueAt 2026-12-08T04:31:00.000Z). Nothing published this run.
