@@ -1,5 +1,38 @@
 # Posting log
 
+## 2026-12-10T00:35:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Thursday, target 1, remaining 1. Selected MIT working paper "Adversarial Hiring" (Arjun Ramani and Whitney Zhang, MIT Economics, job market paper dated 2026-12-07; PDF fetched from the authors' Google Drive link and text extracted): panel of 700,000 Glassdoor interview reports across nearly 10,000 firms (at least 12% of the US workforce); share of hires from online applications 72% to 59% since 2023 (2026 ends Sept); firms facing signal erosion shift to recruiters/referrals, experience and credentials, more intensive interviews, and hire less for entry level (5.7% per SD lower legibility); conversely 2010-2022 adoption of coding tests and one-way video interviews shifted sourcing toward online applications, cut human rounds, and lowered education (coding tests) / experience (one-way video) of hires. Corroborated by Reason (2026-12-09) and Futurism (2026-12-09), both fetched. Angle: the cover letter's replacement is "who you know"; a live signal beats a referral, with the caveat that the assessment data predates candidate AI and only counts with readable reasons a recruiter can overrule. Distinct from li-looks-ai-written (11-23) and li-resume-first-cut (12-03). Ratios all on target; no competitor named (none fits honestly). Ployo named with one stats-pack figure (30,000+), no ployo.ai link. check_facts PASS first try (warn no_link). Image: commute, IMAGE_N=3, candidate 1 kept (all three clean; most wordmark clearance). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: UKG/Workplace Intelligence Gen Z front-line AI survey (HR Dive 12-09, not hiring), Glassdoor word of the year "surrender", Tech Policy Press on EU AI Act fairness standards, Hunt Scanlon recruiting AI adoption.
+
+### li-who-you-know | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+The cover letter is dead, and most companies replaced it with the oldest filter there is. Who you know.
+
+That's my read of a new MIT working paper, Adversarial Hiring, by Arjun Ramani and Whitney Zhang. They built a panel from 700,000 Glassdoor interview reports across nearly 10,000 firms. Since 2023, the share of hires coming from online applications fell from 72% to 59%.
+
+Their explanation is simple. When AI can write a polished application for anyone, the application stops telling you who's good. So firms fall back on signals AI can't fake: referrals, recruiters, years of experience, credentials, extra interview rounds. For entry-level roles, they hire less.
+
+Nobody announced it. It happened one hiring manager at a time.
+
+The part I keep rereading is the other half of the paper. In the 2010s, when firms adopted coding tests and one-way video interviews, the effect ran the other way. More hires came through online applications, fewer human rounds were needed, and the people hired had less experience or less formal education on paper. Asking candidates to show something gave firms the nerve to look past the CV.
+
+I build AI video interviewers at Ployo, 30,000+ interviews so far, so of course I like that finding. I'd still be careful with it. Their assessment data stops in 2022, before every candidate had a chatbot open in another tab. A video interview only adds signal if it asks for something a person has to do live, and if a recruiter can read why someone scored the way they did and overrule it.
+
+The fallback is worse, though. A referral is a signal too. Mostly it tells you who already knows someone inside.
+
+When the open application door closes, the first people locked out are the ones with nobody to call.
+
+#Hiring #Recruiting #TalentAcquisition #AIinHiring #EarlyCareers
+
+**Format:** commute photograph
+**Buffer post id:** 6b19f3adffb6fd582ec77541
+**dueAt:** 2026-12-10T05:00:00.000Z
+
+---
+
 ## 2026-12-09T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-disclose-first, 00:31Z run, dueAt 2026-12-09T05:55:00.000Z). Nothing published this run.
