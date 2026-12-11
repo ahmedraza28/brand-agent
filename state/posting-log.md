@@ -1,5 +1,38 @@
 # Posting log
 
+## 2026-12-11T00:35:23Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Friday, target 1, remaining 1. Slow news day: nothing fresh cleared the quality and grounding bar. Considered and passed: McLean & Co. 2027 HR Trends via HR Dive 12-10 (HR capacity dips during AI rollout; recruiting only mentioned as priority #2, no hiring substance), HR Executive "sea of sameness" (opinion column, could not verify full text), Use.AI survey via TechRadar 2026-11-08 (employed 29% vs unemployed 14% withdrew from AI interviews; a month old and no primary source fetchable, tech-insider 410), Deel 2027 forecast (vendor predictions), Cangrade growth PR. Fallback to opinion bank: time-to-no (never used; hiring-native; chose it over the older non-hiring null entries at the top of the bank per persona earned-territory rule). One supporting fact verified this run on greenhouse.com/blog/2026-candidate-ai-interview-report: 2,950 job seekers (US, UK, Ireland, Germany, Australia); 38% of US candidates who completed an AI interview never heard back at all. Not the opener. Ployo named with one stats-pack figure (340,000+), no ployo.ai link. check_facts PASS (warn no_link). Image: recruiter-desk, IMAGE_N=3, candidate 1 kept (all three clean; best wordmark clearance). firstComment attempted but Buffer returned "LinkedIn first comment requires a paid plan", so republished without it (source link omitted). Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT).
+
+### bank-time-to-no | LinkedIn | LIVE (customScheduled)
+
+**Kind:** bank-take
+
+**Text:**
+Time-to-hire is the wrong number on your dashboard. The one that costs you is time-to-no.
+
+Time-to-no is how long a candidate waits to learn they were never getting the job. Most teams don't track it. Most ATS reports don't have a field for it.
+
+Look at that wait from the other side. Someone finishes your interview on a Tuesday night, after a shift. They check their email at lunch for a week. They hold off on two other applications because yours felt close.
+
+Greenhouse surveyed 2,950 job seekers this year for its Candidate AI Interview Report. In the US, 38% of people who completed an AI interview never heard back at all. They never got the rejection email either.
+
+That number should embarrass my industry more than anyone's. I build AI video interviewers at Ployo, where we have graded 340,000+ candidate answers, and the whole case for interviewing everyone early is that you know sooner. If the AI has scored a few hundred people by Thursday and a recruiter still sits on everyone who isn't moving forward, we automated the easy half and kept the cruel half.
+
+A fast no is still a decision a person has to own. It should carry a reason the candidate can read, and a recruiter should be able to overrule it before it goes out. But it should go out. Days, not weeks.
+
+Time-to-hire tells you how fast you found one person. Time-to-no tells you how you treated everyone else.
+
+#Hiring #Recruiting #TalentAcquisition #CandidateExperience #AIinHiring
+
+**Format:** recruiter-desk photograph
+**Buffer post id:** 6b1b453f9b8eb9c2dd0530a2
+**dueAt:** 2026-12-11T04:27:00.000Z
+
+---
+
 ## 2026-12-10T08:32:00Z
 
 target-met: research_per_day=1, already 1 post today (li-who-you-know, 00:35Z run, dueAt 2026-12-10T05:00:00.000Z). Nothing published this run.
