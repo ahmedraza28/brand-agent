@@ -1,5 +1,38 @@
 # Posting log
 
+## 2026-12-12T00:35:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Saturday, target 1, remaining 1. Selected Goldman Sachs reportedly weighing a cut of at least 10% to annual junior investment banker hiring, including fewer spots in the 2028 summer intern class (Bloomberg 2026-12-11; fetched NY Post via Yahoo Finance 2026-12-11 and Tech Startups 2026-12-11, both citing Bloomberg; no final decision; spokesperson Jennifer Zuccarelli: summer analyst program "remains a major source of talent"; about 2,500 interns in 2026, less than 1% of applicants make the final cut). Framed as reported, not decided. Angle: the junior years were the assessment; shrinking them moves the decision earlier onto thinner evidence and back to proxies (school, referral, CV); a real early look with reasons a recruiter can overrule does not replace an internship. Distinct from li-resume-first-cut (12-03, Goldman HR head on resume predictiveness, outside 7 days) and li-who-you-know (12-10, MIT paper). Ratios all on target. Ployo named with one stats-pack figure (30,000+), no ployo.ai link. check_facts: first draft FAILED borrowed_opener (no own figure), fixed by adding 30,000+, then PASS (warn no_link). Image: empty-room, IMAGE_N=3, candidate 1 kept (all three clean). No firstComment (paid plan required). Closed on a specific question (last 5 closed on verdicts). Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: Implan entry-level $11.1B GDP estimate (CNBC/Fortune 12-10/11, causation caveated), HR Executive candidates walking away over missing details, Fusemachines phone-based AI interviews launch, HR Brew early-2027 hiring outlook.
+
+### li-junior-years | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+Cutting junior hiring because AI can do the junior work misses what the junior work was for. It was the longest job interview you ever ran.
+
+Goldman Sachs is reportedly weighing a cut of at least 10% to junior investment banker hiring, according to Bloomberg, including fewer spots in the 2028 summer intern class. No final decision yet. The reasoning is that AI agents now handle work analysts used to spend their first years on.
+
+Maybe they do. I'm not going to argue with the spreadsheets.
+
+My worry is what that grunt work was quietly doing. A summer analyst building a model at 1am is also being watched. Someone senior sees how they handle a wrong number, or an ask nobody explained properly. Goldman's spokesperson told the New York Post the summer analyst program "remains a major source of talent." Fewer than 1% of applicants make that final cut. The internship is the assessment.
+
+Shrink it and the decision moves earlier, onto thinner evidence.
+
+My bet: most firms fill that gap with the old proxies. The school, the referral, the CV that looks like last year's hires. They're cheaper than watching anyone work, and they're the filters everyone spent a decade promising to move past.
+
+I build AI video interviewers at Ployo, 30,000+ interviews so far, so I'm biased toward one answer. If you can't watch people work for ten weeks, at least get a real look at how they think before the cut, with reasons a recruiter can read and overrule. That doesn't replace an internship. Nothing I've built does.
+
+If the junior years were how you found your future partners, where do you find them now?
+
+#Hiring #EarlyCareers #TalentAcquisition #FutureOfWork #AIinHiring
+
+**Format:** empty-room photograph
+**Buffer post id:** 6b1c96a8669944ad5fa6d9b3
+**dueAt:** 2026-12-12T04:54:00.000Z
+
+---
+
 ## 2026-12-11T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (bank-time-to-no, 00:35Z run, dueAt 2026-12-11T04:27:00.000Z). Nothing published this run.
