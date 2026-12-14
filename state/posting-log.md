@@ -1,5 +1,38 @@
 # Posting log
 
+## 2026-12-14T00:31:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Monday, target 1, remaining 1. Selected the UK ICO's final automated decision-making guidance (published 2026-12-09; confirmed via Burges Salmon 2026-12-10) plus its Recruitment Rewired page on meaningful human involvement (ico.org.uk, fetched: managers review "green" candidates closely, glance at "red" ones then reject, which the ICO says "constitutes solely ADM"; involvement "must be applied to every candidate, not just those who score highly"), and the CNIL FAQ on automated decisions (cnil.fr, dated 2026-12-11, fetched: a reviewer who validates the output "mécaniquement" leaves the decision automated; productivity targets and file volumes should not push reviewers to systematically accept the tool's suggestions). Lead found via PPC Land 2026-12-13 ("Clicking approve on an AI shortlist isn't human review, four regulators say"). Angle: human review is real for the top of the ranked list and theatre at the bottom; a low score should be the slowest screen. Distinct from li-rejection-needs-a-reason (12-08, Colorado post-decision disclosure) and li-say-what-the-software-does (11-26, AU transparency). Ratios all on target. Ployo named with one stats-pack figure (340,000+), no ployo.ai link. check_facts PASS first try (warn no_link). Image: hands-detail, IMAGE_N=3, candidate 2 kept (all three clean; most natural hand). No firstComment (paid plan required). Closed on a verdict (previous post closed on a question). Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: Ticker News on AI applications pushing hiring to referrals (overlaps li-who-you-know 12-10), Moneycontrol entry-level 80,000 jobs report, CTech on identifying real talent, Kelly HRO flash report.
+
+### li-red-pile | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+Most human review in AI hiring is real at the top of the list and theatre at the bottom.
+
+The UK's ICO finalised its guidance on automated decision-making last week. Its recruitment research describes a pattern I've seen on more screening dashboards than I'd like. A hiring manager looks closely at the candidates the tool marked green. The ones marked red get a glance, then a rejection.
+
+The ICO's view is that those red rejections are solely automated decisions. A person clicked the button. The tool made the call.
+
+Two days later France's CNIL said much the same. If a reviewer just validates the algorithm's output mechanically, the decision is still automated. It added a warning every TA leader with a volume target should read twice: productivity goals and file counts shouldn't push reviewers into accepting the tool's suggestions by default.
+
+So the regulators found the soft spot. Nobody rubber-stamps a yes. You rubber-stamp a no, because a no feels free.
+
+I build AI video interviewers at Ployo, and we've graded 340,000+ candidate answers. The temptation on our side is to make the bottom of the list easy to clear. One click and forty people are gone. I understand why. It looks great in a demo.
+
+I think it's the wrong thing to build. A low score should be the slowest screen in the product. It should show the reasons, the answer that earned them, and a way to disagree that a recruiter actually has time to use. The ICO put it plainly: meaningful human involvement "must be applied to every candidate, not just those who score highly."
+
+If your people only read the shortlist, the AI is doing the rejecting.
+
+#Hiring #AIinHiring #TalentAcquisition #Recruiting #ResponsibleAI
+
+**Format:** hands-detail photograph
+**Buffer post id:** 6b1f39afbee0e9daae118754
+**dueAt:** 2026-12-14T04:47:00.000Z
+
+---
+
 ## 2026-12-13T08:31:00Z
 
 skip-day: sun
