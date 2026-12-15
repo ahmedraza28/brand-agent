@@ -1,5 +1,40 @@
 # Posting log
 
+## 2026-12-15T00:31:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Tuesday, target 1, remaining 1. Selected Skilled Nursing News 2026-12-14 (Amy Stulick, fetched): Monarch Healthcare Management (Minnesota nursing homes) seeks to hire 400-plus people a month; VP Innovation Dan Strittmater: its 10 TA staff "were all booked out for two weeks because they were doing the interviews"; asynchronous AI interviews now, close to half of interviewees consent, candidates can always opt out. Angle: an AI interview candidates can refuse earns more trust; opt-out as a design choice, especially in care; recruiters' time returned to those who want a person. Distinct from li-red-pile (12-14, human review of rejections) and all 7-day ledger entries. Ratios all on target. Ployo named with one stats-pack figure (30,000+), no ployo.ai link; AU care touched. check_facts: first draft PASS with borrowed_data_only warning, added 30,000+, then PASS (warn no_link). Image: care-worker, IMAGE_N=3, candidate 1 kept (candidate 2 garbled wordmark). No firstComment (paid plan required). Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: LinkedIn Hiring Pro Claude connector (SBT 12-14), HR Dive 'AI making workers want to quit', Axios 'Human or bot' (unfetchable), TechTimes applicant rejected 5 seconds after AI interview (too close to li-red-pile), Talvio launch.
+
+### li-fast-door | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+An AI interview that candidates can refuse is worth more than one they can't.
+
+Monarch Healthcare Management runs nursing homes in Minnesota and tries to hire 400-plus people a month. Its VP of innovation, Dan Strittmater, told Skilled Nursing News that before AI, the company's 10 talent acquisition staff "were all booked out for two weeks because they were doing the interviews."
+
+Two weeks. In care hiring, that's long enough for a good aide to take a shift somewhere else.
+
+So Monarch moved interviews to asynchronous AI. The detail I keep coming back to is the consent rate. Close to half of candidates agree to the AI interview. Anyone can opt out.
+
+Most vendors would call that an adoption problem. I'd call it the reason the other half trust it.
+
+I build AI video interviewers at Ployo, 30,000+ interviews so far, and plenty of the teams using it hire carers and nurses in Australia. The pressure from my side of the table is always to make the AI interview the only door. Cleaner funnel. Better dashboard.
+
+I think that's a mistake, and in care more than anywhere. You're hiring people whose whole job is reading how someone else is feeling. Letting them choose how they get assessed tells you something about them. It tells them a lot more about you.
+
+The quieter win in Monarch's setup sits behind the adoption number. Ten recruiters got their calendars back, and they can spend that time on the people who wanted a person.
+
+Make the AI interview the fast door. Never the only door.
+
+#Hiring #AIinHiring #AgedCare #TalentAcquisition #HealthcareHiring
+
+**Format:** care-worker photograph
+**Buffer post id:** 6b208b3e48a3319c5509cc2e
+**dueAt:** 2026-12-15T05:22:00.000Z
+
+---
+
 ## 2026-12-14T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-red-pile, 00:31Z run, dueAt 2026-12-14T04:47:00.000Z). Nothing published this run.
