@@ -1,6 +1,15 @@
 {
   "covered": [
     {
+      "topic_key": "li-same-score",
+      "title": "NYU 'Validating the Decision Basis of LLM Resume Screeners' (arXiv 2612.17139, 2026-12-10; Unite.AI 2026-12-11): 10 models, 24% of qualification upgrades left score flat or lower, name changes shifted decision basis in 20% often with identical scores, group audits caught only 2%; take: outcome audits can pass a screener judging on the wrong basis, audit the reasons",
+      "url": "https://arxiv.org/abs/2612.17139",
+      "platform": [
+        "linkedin"
+      ],
+      "posted_at": "2026-12-16T00:31:00Z"
+    },
+    {
       "topic_key": "li-fast-door",
       "title": "Monarch Healthcare Management (Skilled Nursing News 2026-12-14): 400-plus hires/month, 10 TA staff were booked two weeks doing interviews; async AI interviews, close to half of candidates consent, anyone can opt out; take: make the AI interview the fast door, never the only door",
       "url": "https://skillednursingnews.com/2026/12/monarchs-nursing-home-workforce-wins-under-utilized-funding-streams-ai-interviews-frontline-storytelling/",

@@ -1,5 +1,38 @@
 # Posting log
 
+## 2026-12-16T00:31:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Wednesday, target 1, remaining 1. Selected NYU study "Validating the Decision Basis of LLM Resume Screeners" (Cho, Berman, Black; arXiv 2612.17139, submitted 2026-12-10; fetched abs + html, affiliations NYU) with Unite.AI coverage 2026-12-11 (fetched): 10 models, 7 real US job ads; improving one qualification left the score effectively unchanged or lower in 24% of tests; name-only changes shifted the decision basis in 20% of tests, almost half with no significant final-score difference; grouped by ethnicity and gender, differences in only 2%; quote "decision-level audits alone are insufficient"; authors do not endorse LLMs in employment decisions. Angle: outcome audits can pass a screener judging on the wrong basis; a score must carry its reasons so a recruiter can see drift and overrule. Distinct from li-red-pile (12-14, human review of rejections) and li-rejection-needs-a-reason (12-08). Ratios all on target. Ployo named with one stats-pack figure (340,000+), no ployo.ai link. check_facts PASS first try (warn no_link). Image: waiting, IMAGE_N=3, candidate 1 kept (all three clean). No firstComment (paid plan required). Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: HRD NZ survey on AI in hiring, HR Dive Urban Outfitters holiday hiring with fewer applicants, HR Dive 'This job market is exhausting', Proactive Talent relaunch PR, Anthropic deceptive-recruitment disruption (war/trafficking, sensitive, skipped).
+
+### li-same-score | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+An AI hiring audit that only checks the final score can pass a screener that is judging people on the wrong thing.
+
+A team at NYU just showed how. They gave ten AI models seven real US job ads and real resumes, then changed one detail at a time. Upgrade a single qualification. Or change nothing but the name at the top.
+
+In 24% of tests, making a resume better left its score flat or pushed it lower.
+
+In 20%, swapping only the applicant's name changed which qualifications the model leaned on. Almost half of those cases showed no significant difference in the final score. Same number. Different rules.
+
+That's the part I keep rereading. Most AI hiring audits look at outcomes: pass rates by group, whether stronger candidates rank higher on average. When the researchers grouped applicants by ethnicity and gender instead of by individual name, the differences showed up in only 2% of tests. The group audit looks clean while individual people get judged on different criteria. Their conclusion is blunt: "decision-level audits alone are insufficient."
+
+I build AI video interviewers at Ployo, and we've graded 340,000+ candidate answers, so this is my category whether I like it or not. What I take from it is about what a score has to carry. A bare number can't be checked. A score that shows which requirement it was measured against, and which part of the answer met it, can. A recruiter can spot when the basis drifts and overrule it.
+
+The authors say they don't endorse using LLMs in employment decisions at all. I build these systems, so I land somewhere else. But they've earned the skepticism, and every vendor should have to answer this paper.
+
+Audit the reasons. The number will lie to you politely.
+
+#AIinHiring #Hiring #TalentAcquisition #ResponsibleAI #Recruiting
+
+**Format:** waiting photograph
+**Buffer post id:** 6b21dca5582d8d7ab2958753
+**dueAt:** 2026-12-16T04:02:00.000Z
+
+---
+
 ## 2026-12-15T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-fast-door, 00:31Z run, dueAt 2026-12-15T05:22:00.000Z). Nothing published this run.
