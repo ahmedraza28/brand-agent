@@ -1,5 +1,42 @@
 # Posting log
 
+## 2026-12-17T00:31:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Thursday, target 1, remaining 1. Ratios all on target. Slow news day: no candidate cleared the quality + grounding bar. Considered: Bloomberg Law 'Colorado Delays Enforcement of AI Hiring Disclosure Law to April' (paywalled, could not verify the delay from a second source), Mashable 'AI job interviews are getting trolled' (article not fetchable; overlaps li-nods-at-everything), Indeed Hiring Lab seasonal hiring peak (thin hiring-mechanics angle), Revelio junior developer -40% (figure is AI-exposed entry-level roles broadly, entry-level covered 12-12), Fusemachines AI interview scorecards (vendor PR only), Brilliant AI hiring fraud summit (details unverified). Fell back to opinion bank: build-cheat-proof-not-cheat-detection (last_used null), fresh angle: the follow-up question is the cheat-proof part, spend detection budget on question design, false flags cost real people. No external facts cited; Ployo named with stats-pack figure 340,000+, no ployo.ai link. check_facts PASS first try (warn no_link). Image: interview-room, IMAGE_N=3, candidate 2 kept (all three clean). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT).
+
+### bank-cheat-proof-interview | LinkedIn | LIVE (customScheduled)
+
+**Kind:** bank-take
+
+**Text:**
+If a chatbot can pass your interview, the problem is your interview.
+
+Every week I see another pitch for catching candidates who use AI mid-interview. Tab-switch alerts, detectors that flag answers as "too polished." Maybe some of it works for a month. Then the candidates' tools get better, and you're paying for an arms race you started.
+
+I build AI video interviewers at Ployo. We've graded 340,000+ candidate answers, and the questions that worry me are never the ones where someone might have had help. They're the ones where help would be enough.
+
+"Tell me about a time you handled a difficult customer" is a prompt. Anything can answer a prompt. A model will hand you a cleaner STAR story than most people can, in about four seconds.
+
+The question that holds up is the second one. Why did you call her back instead of emailing? What would you have done if the manager was standing right there?
+
+That's where a co-pilot stalls. The answer only exists in the person's head, in the trade-off they made and the messy detail that never made the polished version.
+
+So I'd move the detection budget into question design. Fewer scripted openers, more follow-ups that hang off whatever the candidate just said. Score the reasoning and let the phrasing go.
+
+Detection has a cost nobody budgets for, too. Every false flag lands on a real person, and it's usually the nervous one, or the one answering in their second language.
+
+An interview you have to police is an interview you haven't finished writing.
+
+#Hiring #AIinHiring #TalentAcquisition #Recruiting #InterviewDesign
+
+**Format:** interview-room photograph
+**Buffer post id:** 6b232e2455ab2eb5f02edf61
+**dueAt:** 2026-12-17T04:49:00.000Z
+
+---
+
 ## 2026-12-16T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-same-score, 00:31Z run, dueAt 2026-12-16T04:02:00.000Z). Nothing published this run.
