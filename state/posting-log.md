@@ -1,5 +1,38 @@
 # Posting log
 
+## 2026-12-18T00:31:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Friday, target 1, remaining 1. Ratios all on target. Selected Glassdoor time-to-offer study via HR Dive 'What is slowing time-to-hire?' (Lara Ewen, 2026-12-17, fetched: 374,000 interview reviews resulting in an offer, 26% longer than 2016, nearly 20 days, Chris Martin quotes "most of the lengthening took place in the pre-LLM era", "interviews are getting longer and it's not clear why", remote interviews let companies add more interviewers) cross-checked with Allwork.Space 2026-12-15 (fetched: 15.8 days 2016 vs 19.9 days 2026, offers within a week 46% vs 33%, most added time before generative AI, plateaued past two years). Angle: video made the extra interviewer free, loops grew rounds; each interviewer must name what only they check; a faster AI first round does not fix a slow loop on its own. Distinct from bank-time-to-no (12-11, waiting for a no). Ployo named with stats-pack figure 15,000+, no ployo.ai link. check_facts: first draft FAIL borrowed_opener, added 15,000+, then PASS (warn no_link). Image: recruiter-desk, IMAGE_N=3, candidate 2 kept (1 and 3 headline crowded the face). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: Bloomberg AI-written resumes send hiring back to pre-internet age (paywalled, not verified), HR Executive AI hiring governance, PYMNTS state AI laws, Enhans pays first-round interviewees (could not verify), Indeed Hiring Lab savings buffer (not hiring mechanics), Defense One Russian recruiting campaign (sensitive, skipped).
+
+### li-one-more-round | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+Our interview loops got slower over the last decade, and I'd blame the free calendar invite long before I'd blame AI.
+
+Glassdoor looked at 374,000 interview reviews that ended in an offer. In 2016 the wait from interview to offer averaged 15.8 days. In 2026 it's 19.9. Back then, 46% of offers landed within a week of the interview. Now it's 33%.
+
+The easy story is the AI arms race. Candidates mass-apply, recruiters mass-filter, everything jams. But Glassdoor says most of that lengthening happened before LLMs went mainstream, and it has been flat for two years. Their economist, Chris Martin, also said this, which I keep rereading: "interviews are getting longer and it's not clear why."
+
+I think it's fairly clear. When interviews moved onto video, the extra interviewer became free. No room to book, no flight, just one more invite. So a loop that used to be three conversations quietly turned into five, and each one adds a calendar to wait on and another person who can say "let's see one more."
+
+Five interviewers rarely learn five times as much. Mostly they ask the same question in different shirts and then wait on each other's feedback.
+
+I build AI video interviewers at Ployo. They've saved recruiters 15,000+ hours, so I'd love to tell you a faster first round fixes this. On its own it doesn't. Cut the screen to a day and you've saved a day, while the four rounds behind it still take three weeks.
+
+The test I'd run on any loop is boring. Every interviewer names the one thing they're checking that nobody else in the loop is. Anyone who can't is there out of habit.
+
+If nobody can say what a round is for, that round is the delay.
+
+#Hiring #TimeToHire #TalentAcquisition #Recruiting #InterviewDesign
+
+**Format:** recruiter-desk photograph
+**Buffer post id:** 6b247f981944729d889a768b
+**dueAt:** 2026-12-18T05:35:00.000Z
+
+---
+
 ## 2026-12-17T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (bank-cheat-proof-interview, 00:31Z run, dueAt 2026-12-17T04:49:00.000Z). Nothing published this run.
