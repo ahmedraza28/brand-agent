@@ -1,5 +1,38 @@
 # Posting log
 
+## 2026-12-19T00:31:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Saturday, target 1, remaining 1. Ratios: competitor naming LOW (30% vs 33%), others on target. Selected Robert Half survey via HR Dive 'nearly 4 in 10 US workers eye the door going into 2027' (Lara Ewen, 2026-12-18, fetched) traced to the primary PR Newswire release (fetched: independent research firm, November 2026, 2,000+ US professionals; 38% plan to look in H1 2027; challenges: competition 60%, slow processes 44%, AI-generated assessments and interviews 43%, scam recruiters promoting fake jobs 36%). Angle: to a candidate, a real AI interview invite and a scam share the same shape; the industry verifies the candidate (Alex Verify, fetched alex.com this run: 'scores every application for fraud risk', 'Confirm the candidate is real') but not the employer; the invite must carry its own proof. Competitor named on a genuine strength, no dunk. Distinct from li-interview-nobody-reads (12-02) and bank-time-to-no (12-11). Ployo named with stats-pack 70%+, no ployo.ai link. check_facts PASS first try (warn no_link). Image: hands-detail, IMAGE_N=3, candidate 2 kept (all three clean). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: Illinois revised AI hiring notice rules (Bloomberg, paywalled; could not verify any December revision, latest found is the June withdrawal), Entrepreneur 'AI isn't taking your job', AfroTech entry-level decline (entry-level covered 12-10/12-12), Bloomberg AI-written resumes (paywalled), Defense One Russian recruiting campaign (sensitive, skipped).
+
+### li-invite-looks-like-a-scam | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+To a job seeker right now, a real AI interview invite and a recruiting scam look almost identical.
+
+Robert Half surveyed 2,000+ US professionals in November. 38% plan to look for a new job in the first half of 2027, and when asked what makes the search hard, 43% named AI-generated assessments and interviews. 36% named scam recruiters promoting fake jobs. Same list, seven points apart.
+
+I don't think that's a coincidence. Look at it from the candidate's side. An email from a name you've never heard, a link, a camera switching on, and something asking you questions. Nobody to call. No idea who watches the recording. That is also the exact shape of the scam.
+
+Our side of the market has put real effort into proving the candidate is real. Alex built a whole product for it, Verify, which scores every application for fraud risk. Fair problem, sensible thing to build. Almost nobody is working on the reverse, which is proving to the candidate that the employer is real.
+
+I build AI video interviewers at Ployo, where 70%+ of candidates finish the interview. I'd like that number higher, and my guess is some of the people who never click are doing exactly this math.
+
+So the invite has to carry its own proof. Name the recruiter who will actually read the answers. Link the real job on your own careers site, not a lookalike domain. Say what's being assessed and how long it takes. Then give a date they'll hear back by, and keep it.
+
+None of that is clever. It just costs a scammer more than it costs you.
+
+If your interview invite would pass for phishing, your best candidates are already treating it that way.
+
+#Hiring #AIinHiring #CandidateExperience #TalentAcquisition #Recruiting
+
+**Format:** hands-detail photograph
+**Buffer post id:** 6b25d12b9707a6660058ba96
+**dueAt:** 2026-12-19T05:00:00.000Z
+
+---
+
 ## 2026-12-18T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-one-more-round, 00:31Z run, dueAt 2026-12-18T05:35:00.000Z). Nothing published this run.
