@@ -1,5 +1,11 @@
 # Posting log
 
+## 2026-12-19T08:31:00Z
+
+target-met: research_per_day=1, already 1 post today (li-invite-looks-like-a-scam, 00:31Z run, dueAt 2026-12-19T05:00:00.000Z). Nothing published this run.
+
+---
+
 ## 2026-12-19T00:31:00Z
 
 spotlight: skipped (disabled). takes: skipped (disabled).
