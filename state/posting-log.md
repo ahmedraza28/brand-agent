@@ -1,5 +1,38 @@
 # Posting log
 
+## 2026-12-21T00:31:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Monday, target 1, remaining 1. Ratios: competitor naming LOW (30% vs 33%), AU care/health LOW (30% vs 33%), others on target. Slow news day (holiday week): no candidate cleared the quality + grounding bar. Considered: Reuters youth employment in AI-exposed jobs 19% below peers (figure not verifiable from a fetched primary; entry-level covered 12-10/12-12), SaaStr on Avature Cortex (product launched 2026-11-03, stale), 'Free uni for nurses could shrink care workforce' (Google News date unreliable, only 2022 coverage found), Brainfood 532 (ICO ADM guidance already covered 12-14; referrals covered 12-10), Yahoo 'telltale signs of AI-dependent candidates' (fluff). Fell back to opinion bank: ai-scales-the-bias-you-feed-it (last_used null). Fresh angle: a scorer trained on a decade of care-sector phone screens learns what past hires sounded like; claim 'audited' not 'unbiased'; the audit must be external. Facts verified this run: Reuters/Jeffrey Dastin 2018-10-10 via Euronews syndication (ten years of resumes, most from men, penalised "women's"); Sapia.ai bias-audit page (BLDS, LLC disparate impact analysis of Chat Interview models, US and Canada, no practically significant disparate impact; summary published). Concession that Ployo has not commissioned an equivalent audit taken from config/competitors.md (Sapia entry). Named customers Alpha Nursing + Age Care Directions (as customers only, no data). Ployo named with stats-pack figure 23 languages, no ployo.ai link. check_facts PASS first try (warn audio_term_elsewhere: 'phone screens' refers to historical human screens; warn no_link). Image: care-worker, IMAGE_N=3, candidate 2 kept (all three clean). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT).
+
+### bank-bias-you-feed-it | LinkedIn | LIVE (customScheduled)
+
+**Kind:** bank-take
+
+**Text:**
+Train an AI screener on your past hiring decisions and it will learn your bias faster than any recruiter you ever onboarded.
+
+The cautionary tale in my corner of the industry is eight years old now. Reuters reported in 2018 that Amazon built a resume-scoring model on ten years of applications, most of them from men. The model taught itself to mark down CVs containing the word "women's." Nobody wrote that rule. The history wrote it.
+
+I think about this more than I'd like, because of who we build for. A lot of Ployo's AI video interviews run for Australian care providers, Alpha Nursing and Age Care Directions among them. Plenty of brilliant carers are answering in their second language, which is part of why the interview runs in 23 of them.
+
+Now picture a scorer trained on a decade of phone screens from that sector. Whoever sounded fluent and relaxed on a ten-minute call got through. The model doesn't learn what a good carer looks like. It learns what the last batch of hires sounded like, then applies that to five hundred applicants at 3am without blinking.
+
+So I won't call our system unbiased. I can't prove that, and nobody else can by saying it. The claim I'll stand behind is narrower: we look for bias on purpose, every score comes with reasons a recruiter can read, and a person can overrule it.
+
+The looking also has to be done by someone outside the building. Sapia, an Australian competitor of ours, commissioned an independent disparate impact analysis from BLDS, a statistics firm, on its chat interview models for the US and Canada, and published the findings. That is the right bar. We haven't commissioned ours yet, and I'd rather say so here than in a procurement call.
+
+If your vendor's fairness story has no outside auditor's name in it, it's a story.
+
+#AIinHiring #HiringBias #TalentAcquisition #Recruiting #AgedCare
+
+**Format:** care-worker photograph
+**Buffer post id:** 6b28745b0a2e7b2b42aab004
+**dueAt:** 2026-12-21T05:42:00.000Z
+
+---
+
 ## 2026-12-20T08:31:00Z
 
 skip-day: sun

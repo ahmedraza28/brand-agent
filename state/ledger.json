@@ -1605,6 +1605,15 @@
         "linkedin"
       ],
       "posted_at": "2026-12-19T00:31:00Z"
+    },
+    {
+      "topic_key": "bank-bias-you-feed-it",
+      "title": "Slow-day bank take (ai-scales-the-bias-you-feed-it): AI screeners trained on past decisions scale the bias in them (Amazon 2018 resume model, Reuters); claim 'audited' not 'unbiased'; Sapia's independent BLDS disparate impact analysis as the bar; AU care angle",
+      "url": "https://www.sapia.ai/sapia-ai-recruitment-software/sapia-releases-its-independent-bias-audit",
+      "platform": [
+        "linkedin"
+      ],
+      "posted_at": "2026-12-21T00:31:00Z"
     }
   ]
 }
