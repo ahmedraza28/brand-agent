@@ -1,6 +1,15 @@
 {
   "covered": [
     {
+      "topic_key": "li-first-forty",
+      "title": "SEEK Employment Report November 2026 (Staffing Industry Analysts 2026-12-21, Capital Brief 2026-12-17): AU job ads -9.6% YoY, applications per ad +13.7% YoY in October, ninth straight monthly rise, record high; take: record applicants add no choice if only the first forty get read, application order is an unwritten filter that hurts night-shift carers most",
+      "url": "https://www.staffingindustry.com/news/global-daily-news/seek-australian-job-ads-fall-96-in-november",
+      "platform": [
+        "linkedin"
+      ],
+      "posted_at": "2026-12-22T00:31:00Z"
+    },
+    {
       "topic_key": "li-same-score",
       "title": "NYU 'Validating the Decision Basis of LLM Resume Screeners' (arXiv 2612.17139, 2026-12-10; Unite.AI 2026-12-11): 10 models, 24% of qualification upgrades left score flat or lower, name changes shifted decision basis in 20% often with identical scores, group audits caught only 2%; take: outcome audits can pass a screener judging on the wrong basis, audit the reasons",
       "url": "https://arxiv.org/abs/2612.17139",

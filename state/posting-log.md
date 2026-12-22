@@ -1,5 +1,40 @@
 # Posting log
 
+## 2026-12-22T00:31:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Tuesday, target 1, remaining 1. Ratios: competitor naming LOW (27% vs 33%), AU care/health LOW (30% vs 33%), others on target. Selected SEEK's November Employment Report, via Staffing Industry Analysts 2026-12-21 (fetched: job ads -9.6% YoY, -1.6% MoM; applications per ad +13.7% YoY in October, recorded with a one-month lag, ninth consecutive monthly increase, run of all-time highs), cross-checked with Capital Brief 2026-12-17 and Dynamic Business 2026-12-16 (both fetched, agree on -9.6% and the ninth rise; the +13.7% is from SIA only). SEEK's own report page was not reached. No care-specific SEEK figure found, so the care paragraph is marked opinion and the Tuesday/300/number 212 scene is illustrative. Sapia text chat with no camera re-verified this run on its candidate explainer. Ployo named with stats-pack 70%+, no ployo.ai link. check_facts PASS first try (warn no_link). Image: night-shift, IMAGE_N=3, candidate 2 kept (all three clean). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: 'Bill to restore human override to assessments passes Senate' (Google News dated it 12-18, but the vote was 2 July 2026; stale and party-political), Talview lie detector suit filed 2026-11-19 (statute covered in November), Vocare migrant care startup (sponsored content), qz entry-level studies (covered 12-10/12-12).
+
+### li-first-forty | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+A record number of applicants gives you no extra choice if you still only read the first forty.
+
+SEEK's latest Australian numbers: job ads down 9.6% on last year, applications per ad up 13.7% (that figure runs a month behind). It's nine monthly rises in a row and another all-time high. On paper, an employer's market.
+
+Now picture the Tuesday. The ad went up on Friday, 300 people applied, and one recruiter opens them in the order they landed. Somewhere around number 40 there are six decent names. The recruiter stops. I'd stop too.
+
+So the first real filter was who saw the ad first. Nobody chose that rule, and you won't find it in any process doc.
+
+I think it hurts most in care. The person you want for a night shift was probably on one when the ad went up. They slept, did the school run, and applied on Sunday from a phone. Number 212.
+
+There's more than one way to reach number 212. Sapia, a competitor of ours, uses a text chat that people can answer without a camera, and for low friction that's hard to beat. At Ployo it's an AI video interview, and 70%+ of candidates complete it. Both ways, the late applicant gets the same questions as the early one.
+
+But a scored list has a top too. A tired recruiter will stop there just as happily. That's why every score needs readable reasons, and why somebody should open a few from the middle each week to see if the order deserves any trust.
+
+Before your ads go back up in January, pull your last five hires and check when each of them applied.
+
+If all five came in during the first two days, your shortlist was a race.
+
+#Hiring #TalentAcquisition #AIinHiring #Recruiting #AgedCare
+
+**Format:** night-shift photograph
+**Buffer post id:** 6b29c5b763db521ce10d922b
+**dueAt:** 2026-12-22T05:44:00.000Z
+
+---
+
 ## 2026-12-21T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (bank-bias-you-feed-it, 00:31Z run, dueAt 2026-12-21T05:42:00.000Z). Nothing published this run.
