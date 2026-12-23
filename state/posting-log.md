@@ -1,5 +1,40 @@
 # Posting log
 
+## 2026-12-23T00:31:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Wednesday, target 1, remaining 1. Ratios: competitor naming LOW (27% vs 33%), AU care/health LOW (30% vs 33%), others on target. Selected Workable's 360 Agent launch (Workable blog, 2026-12-21, fetched; cross-checked with the press release on TecHR Series, 2026-12-22, fetched): reassesses candidates as scorecards, comments and interview feedback arrive, keeps a history of score changes and the evidence, flags conflicting feedback, hiring team keeps the decision. Distinct from li-nobody-asked (Workable handoff data, November). Angle: the disagreement is the useful output; interviewers should write notes before seeing an AI score. The aged care scene is illustrative ("Picture") and the anchoring claim is marked as opinion. Ployo named with stats-pack 340,000+, no ployo.ai link. check_facts: first draft FAIL unapproved_own_number on the product name "360 Agent" (false positive), so the launch is described without the name, then PASS (warn no_link). Image: empty-room, IMAGE_N=3, candidate 3 kept (all three clean). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: Indeed Hiring Lab 'Two Workforces, One Year Later' (2026-12-22, AI use at work, no hiring findings), GitHub Copilot junior hiring studies (entry-level covered 12-10/12-12), 'AI hiring evaluation said this developer lacked experience' (unverified Reddit story, about 180 days old), ERE 2027 Screening Playbook (could not locate the article).
+
+### li-where-you-disagree | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+The best thing AI can do in a hiring debrief is show you where your interviewers disagree, then stay out of it.
+
+Workable, who we compete with on screening, extended its recruiting agent this week so it keeps working after the first screen. It updates a candidate's score as scorecards, comments and interview feedback come in. I expected that part. The part I'd steal is smaller. It keeps a history of what moved the score and why, and it flags when two people on the team read the same candidate differently. The hiring team still makes the call.
+
+Most hiring processes throw that away. One interviewer gives a 4, another gives a 2, the form says 3, and everyone moves on with a candidate nobody in the room actually described.
+
+Picture an aged care provider hiring a support worker. The roster coordinator loves her: warm, reliable, happy to do weekends. The clinical lead thought she went vague when asked what she'd do if a resident refused their medication.
+
+Average those two and you get "solid." Put them side by side and you know exactly what to ask her next.
+
+I do have a worry about showing people any AI score too early, ours included. They read it. Tell the third interviewer she's scoring high and climbing, and I'd bet you get a high score back.
+
+I build AI video interviewers at Ployo. We've graded 340,000+ candidate answers, and I'd still want every human to write down what they think before they see what the AI thinks. Notes first. Then open the score, read its reasons, and argue with it.
+
+That costs each interviewer maybe five minutes. It's also the only way a second opinion stays a second opinion.
+
+If everyone in your debrief agrees, check who saw the score first.
+
+#Hiring #AIinHiring #TalentAcquisition #Recruiting #AgedCare
+
+**Format:** empty-room photograph
+**Buffer post id:** 6b2b1724a30292cd8335ab63
+**dueAt:** 2026-12-23T05:37:00.000Z
+
+---
+
 ## 2026-12-22T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-first-forty, 00:31Z run, dueAt 2026-12-22T05:44:00.000Z). Nothing published this run.
