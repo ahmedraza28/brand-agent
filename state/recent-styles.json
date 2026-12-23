@@ -1,1 +1,9 @@
-{"_comment": "Anti-repeat memory for the SCENE archetype (config/styles.md). Prepend each run pick, trim to 4.", "recent": ["night-shift", "care-worker", "hands-detail", "recruiter-desk"]}
+{
+  "_comment": "Anti-repeat memory for the SCENE archetype (config/styles.md). Prepend each run pick, trim to 4.",
+  "recent": [
+    "empty-room",
+    "night-shift",
+    "care-worker",
+    "hands-detail"
+  ]
+}
