@@ -1,5 +1,42 @@
 # Posting log
 
+## 2026-12-24T00:34:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Thursday, target 1, remaining 1. Ratios: competitor naming LOW (23% vs 33%), AU care/health LOW (30% vs 33%), others on target. Selected the EDPS AI Regulatory Sandbox Pilot exit report (dated 2026-12-21, published 2026-12-22; primary PDF fetched and searched; lead via PPC Land 2026-12-23, fetched) on the European Commission's CV-ranking Job Matching Application: recruiters can open all applications but it is "highly unlikely that they will do so", so interview selection counts as automated; define in advance an objective volume threshold below which the tool is not used; volume being too high is not sufficient justification. Paired with Sapia.ai's LOOP modelling (IT Brief 2026-12-23, fetched: 1,000 applicants, two jobs, recruiter reads 20, 980 not individually reviewed; the 1,000 / 2 roles / 20 figures confirmed on Sapia's ebook page). Angle: set the applicant number below which AI screening is switched off. Distinct from li-red-pile (12-14, reviewing low scores). The regional Victoria scene is illustrative ("picture"). Ployo named with stats-pack 30,000+, no ployo.ai link. check_facts PASS (warn no_link). Image: recruiter-desk, IMAGE_N=3, candidate 2 kept (all three clean). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: WGU hiring survey (Business Journals 12-23, not fetched), NBC entry-level (covered 12-10/12-12), CEOWORLD on AI resumes and vendor demos.
+
+### li-when-to-switch-it-off | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+Every team using AI to screen applicants should have a number below which they switch it off. My guess is almost nobody has one.
+
+I build AI video interviewers at Ployo, 30,000+ interviews completed, so yes, I'm arguing for less of my own product.
+
+This week the EU's data protection supervisor published its review of a CV-ranking tool built by the European Commission. Recruiters there can open any application they like and ignore the scores. The regulator still treats the choice of who gets an interview as an automated decision, because it's "highly unlikely" they'll read them all.
+
+Then came the bit I'd print out. The Commission is told to set a threshold in advance, tied to application volume, and leave the tool off below it. Saying the volume is too high doesn't count as a reason.
+
+I think that's right, and it travels well outside Brussels.
+
+Sapia, a competitor of ours, has published a useful model: 1,000 applicants, two jobs, and a recruiter who reads 20. At that size nobody was ever going to read the other 980, and a machine that asks everyone the same questions is a real improvement, provided a person can see its reasons and overrule it.
+
+Now picture a home care provider in regional Victoria with nine applicants for a weekend roster. Nine! Someone can ring all of them before lunch. Put a score in front of that recruiter and you've saved an hour, and she may never speak to the one with the messy CV who'd have been lovely with clients.
+
+But the software is already switched on, so all nine get scored.
+
+I don't know what your number is. Thirty, maybe. It depends on the role and how many hours your team really has. Pick it in January, before the ads go up, and write down who chose it.
+
+If you have time to read them all, read them all.
+
+#Hiring #AIinHiring #TalentAcquisition #Recruiting #AgedCare
+
+**Format:** recruiter-desk photograph
+**Buffer post id:** 6b2c689ef4651c6202c4cf5e
+**dueAt:** 2026-12-24T04:20:00.000Z
+
+---
+
 ## 2026-12-23T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-where-you-disagree, 00:31Z run, dueAt 2026-12-23T05:37:00.000Z). Nothing published this run.
