@@ -1,5 +1,44 @@
 # Posting log
 
+## 2026-12-25T00:36:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Friday, target 1, remaining 1. Ratios: competitor naming LOW (23% vs 33%), AU care/health LOW (30% vs 33%), others on target. Selected the Matchworks data breach (Guardian Australia 2026-12-24, read via the kiosknews.app copy; Beinsure 2026-12-24, fetched, agrees that files were downloaded). The provider is deliberately not named in the post, and the disputed scale figures (25,000 clients, 7,085 files) are left out. Privacy Act 1988 Schedule 1, APP 11.2 read in the compilation PDF on legislation.gov.au (2024-12-11 compilation, not the newest); OAIC pages returned a bot check and were not read. VidCruiter SOC 2 Type II, ISO 27001 and Australian hosting confirmed on its security page. Angle: collect less at application, delete rejected applicants' files. The home care agency (200 applicants, six hired) is illustrative ("Picture"). Ployo named with stats-pack 30,000+, no ployo.ai link. check_facts PASS first try (warn no_link). Image: hands-detail, IMAGE_N=3, candidate 1 kept (all three clean). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: HR Executive on vendors training AI on client data (12-23, only the headline was reachable), Axios on the AI hiring doom loop (12-24, saturated).
+
+### li-delete-the-nos | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+The riskiest file in your hiring system probably belongs to someone you rejected two years ago.
+
+This week an Australian employment services provider told jobseekers that files holding their personal information had been downloaded. The Guardian saw the message sent to one of them. It listed a date of birth, government ID and medical information.
+
+A provider like that has to collect a lot. Most employers don't, and they ask anyway.
+
+Picture a home care agency hiring weekend support workers. The application form wants a licence scan, a date of birth, a vaccination record and a health declaration, all before anyone has said hello. 200 people fill it in. Six get hired.
+
+The other 194 have left a scan of their licence with a company that never rang them.
+
+Those checks matter in care, and I wouldn't skip one of them. They can wait until you're about to make an offer.
+
+I'm in this too. I build AI video interviewers at Ployo, 30,000+ interviews completed, and a recording of someone's face and voice is about as personal as a file gets.
+
+Australia's Privacy Act already has a line on this. Once an organisation it covers has no permitted use left for your information, it has to take reasonable steps to destroy or de-identify it. "We might hire again one day" sounds thin to me as a reason to keep a stranger's licence.
+
+If you're buying hiring software, ask where candidate data sits and how it gets wiped. VidCruiter, a competitor of ours, publishes its SOC 2 Type II and ISO 27001 certifications and lets customers pick Australian hosting. That's a fair bar. Hold every vendor to it, us included.
+
+Then ask your own team who deletes the no's, and when they last did it. I suspect that one goes quiet.
+
+Nobody can steal a licence scan you never asked for.
+
+#Hiring #TalentAcquisition #Recruiting #AIinHiring #AgedCare
+
+**Format:** hands-detail photograph
+**Buffer post id:** 6b2dba63b153ef714df5f5cb
+**dueAt:** 2026-12-25T05:19:00.000Z
+
+---
+
 ## 2026-12-24T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-when-to-switch-it-off, 00:34Z run, dueAt 2026-12-24T04:20:00.000Z). Nothing published this run.
