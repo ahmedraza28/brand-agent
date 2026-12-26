@@ -1,5 +1,44 @@
 # Posting log
 
+## 2026-12-26T00:35:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Saturday, target 1, remaining 1. Ratios: competitor naming LOW (27% vs 33%), AU care/health LOW (30% vs 33%), others on target. Selected BMJ Careers' report on AI in medical recruitment, back in the news via DPA/Yahoo on 2026-12-25 (fetched). Figures come from the BMJ Group press release dated 2026-11-18 (fetched, full text read): forms average 142 questions, 3% of medical recruiters use AI to filter, 61% would consider it. The full report was not reached. "More than four and a half hours" is our arithmetic (142 x 2 min = 284 min); the release's "nearly six hours" matches the 172-question longest form. Classet calling candidates the moment they apply confirmed on its homepage. Angle: a form that long invites AI answers, so cut the form before buying a filter. Distinct from li-retyping-the-cv (12-04). Ployo named with stats-pack 340,000+, no ployo.ai link. check_facts: first draft FAIL on an illustrative "300 words", reworded, then PASS (warn no_link). Image: commute, IMAGE_N=3, candidate 1 kept (all three clean). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: JobAssist practice-interview survey (IBTimes 12-23), CNBC on explaining AI mistakes in interviews (12-25, not fetched), DOJ dropping its Colorado AI law challenge (12-25, not fetched).
+
+### li-142-questions | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+If your application form takes an evening to fill in, you've already decided to get AI answers.
+
+Doctors in the UK are warning that AI could turn hospital hiring into a lottery. Candidates use it to apply, recruiters get buried, then recruiters reach for AI to dig themselves out.
+
+I went looking for the form.
+
+BMJ Careers analysed applications for non-consultant medical roles. On average they had 142 questions. Give each one two minutes and that's more than four and a half hours, for one job. I imagine a lot of it gets done after a shift.
+
+I'd use a chatbot too. I think most of us would by about question 30.
+
+In the same report, only 3% of medical recruiters said they use AI to filter applications today, but 61% would consider it. So there's still time to fix the cheaper thing first.
+
+I build AI video interviewers at Ployo, 340,000+ candidate answers graded, so this is where I'm supposed to sell you a better filter. But if a machine wrote the answers on the form, a machine scoring that form tells you very little about the doctor.
+
+Aged care and disability providers in Australia should check this too. Open your own support worker application on a phone and do the whole thing with a timer running. I'd be surprised if anyone senior has done it this year.
+
+Then keep only the questions that would change who you call. Registration and right to work stay. The mini essay on why our values matter to you can go. Ask that out loud instead, with a follow-up, and have a person read the reasons behind any score.
+
+Classet, a competitor of ours, has its AI phone people the moment they apply. I like that instinct. The talking starts while the candidate still cares.
+
+Nobody should have to write 142 answers to earn one conversation.
+
+#Hiring #AIinHiring #TalentAcquisition #HealthcareHiring #AgedCare
+
+**Format:** commute photograph
+**Buffer post id:** 6b2f0b9f20526577bb90f285
+**dueAt:** 2026-12-26T04:20:00.000Z
+
+---
+
 ## 2026-12-25T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-delete-the-nos, 00:36Z run, dueAt 2026-12-25T05:19:00.000Z). Nothing published this run.
