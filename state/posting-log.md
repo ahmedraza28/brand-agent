@@ -1,5 +1,11 @@
 # Posting log
 
+## 2026-12-27T00:31:00Z
+
+skip-day: sun
+
+---
+
 ## 2026-12-26T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-142-questions, 00:35Z run, dueAt 2026-12-26T04:20:00.000Z). Nothing published this run.
