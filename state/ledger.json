@@ -1659,6 +1659,15 @@
         "linkedin"
       ],
       "posted_at": "2026-12-26T00:35:00Z"
+    },
+    {
+      "topic_key": "li-show-them-the-guess",
+      "title": "SEEK privacy policy (updated 2026-11-30, next version effective 2027-01-08): automated decisions table, inferred information (badges, scores, signals) stored for reuse with no person reviewing each inference; take: candidates should see what software inferred about them",
+      "url": "https://au.seek.com/privacy/upcoming",
+      "platform": [
+        "linkedin"
+      ],
+      "posted_at": "2026-12-28T00:35:00Z"
     }
   ]
 }

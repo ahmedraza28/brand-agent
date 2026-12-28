@@ -1,5 +1,48 @@
 # Posting log
 
+## 2026-12-28T00:35:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Monday, target 1, remaining 1. Ratios: competitor naming LOW (30% vs 33%), others on target. Selected SEEK's privacy policy table on automated decisions and inferred information (current version updated 2026-11-30 and the version effective 2027-01-08, both fetched from au.seek.com and compared; the quoted table row is in both). Lead was The Post NZ 2026-12-24 (headline and search summary only, the article body was not reachable, so nothing in the post rests on it). Sapia emailing candidates an inferred personality profile confirmed on its candidate explainer. Ployo human review on request confirmed on ployo.ai/privacy-policy. Angle: show candidates what software inferred about them. Distinct from li-say-what-the-software-does (11-26, the Privacy Act duty). The home care applicant is illustrative and the post says so. "Most companies couldn't draw that table" is marked as a bet. Ployo named with stats-pack 340,000+, no ployo.ai link. check_facts PASS first try (warn no_link). Image: waiting, IMAGE_N=3, candidate 2 kept (all three clean). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: DOJ dropping its Colorado AI law challenge (12-24/25, not fetched), CNBC on explaining AI mistakes in interviews (12-25, not fetched), Brainfood 533 (Veris Insights 2027 TA trends).
+
+### li-show-them-the-guess | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+If software makes a guess about a candidate, the candidate should get to see the guess.
+
+I don't think most of them know there is one.
+
+SEEK's privacy policy has a plain table of what its computers decide. One row covers the things it infers about you from what you've given it: badges, scores, other signals. They get stored so its other systems can use them in later decisions. "No person reviews each individual inference," it says, though staff do monitor accuracy.
+
+Good on them for writing it down. The policy also says employers can view all applicants and make the final decision. I'd bet most companies hiring through a job board couldn't draw that table for their own process.
+
+What bothers me is the wrong guess.
+
+Picture a woman applying for a home care job with a four-year gap on her CV. I'm making her up, and I'm not saying SEEK would misread her. But plenty of software, and plenty of tired people, would see that gap and think "out of practice."
+
+She spent those years looking after her mum, who had dementia.
+
+She may be the readiest person on your list. She'll never find out what the gap cost her, so she can't correct it.
+
+I build AI video interviewers at Ployo, 340,000+ candidate answers graded, so I'm in this too. A score is a guess with a number on it. Our candidates can ask for a human to review theirs, and I doubt many people know they can ask that of any vendor.
+
+Sapia, a competitor of ours, goes further on one part. It emails candidates the personality profile its model inferred from their answers. You may not like what it says, but at least you've read it.
+
+So before the January ads go up, ask your job board and your ATS vendor two questions. What do you infer about applicants? Do they ever see it?
+
+And when a gap or a badge is about to move someone down the list, ring them.
+
+She'd have told you about her mum. Nobody asked.
+
+#Hiring #AIinHiring #TalentAcquisition #Recruiting #AgedCare
+
+**Format:** waiting photograph
+**Buffer post id:** 6b31aec0463a1e3678a1ddf9
+**dueAt:** 2026-12-28T05:09:00.000Z
+
+---
+
 ## 2026-12-27T08:31:00Z
 
 skip-day: sun
