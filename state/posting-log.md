@@ -1,5 +1,46 @@
 # Posting log
 
+## 2026-12-29T00:35:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Tuesday, target 1, remaining 1. Ratios: all on target; Ployo had been named in 30/30 recent posts against a 50% target, so the mention is deliberately skipped here. Selected Flashfire's press release (2026-12-28; TecHR Series and openPR copies both fetched and agree): a human team applies to 1,200 jobs per customer in 60 days, tailored resumes, says it is not an AI tool, Australia listed as a market. The company's own site (fetched) says "AI drafts it, a person reviews it where your plan includes that", so the human-only claim is attributed to the release and conditional in the post. Company not named (no dunk); its interview and offer rates are unaudited and left out. "20 applications a day" is our arithmetic (1,200 / 60). The Thursday call is illustrative. Angle: an application no longer shows interest, so test interest in the first conversation. Distinct from li-looks-ai-written and li-first-forty. check_facts PASS (warn unattributed_number, no_ployo_mention, no_link, borrowed_data_only). Image: interview-room, IMAGE_N=3, candidate 2 kept (all three clean). No firstComment (Buffer has rejected it on this plan). Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: The Economist on recruiters returning to old methods (12-28, body not reachable; overlaps li-who-you-know), Bloomberg Law on New Year state AI laws (12-28, not fetched).
+
+### li-someone-else-applied | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+I'd stop hunting for AI-written applications. I'd bet some of the emptiest ones in your pile are sent by people.
+
+On Monday a job application service put out a press release. You sign up, and it says a team of humans will apply to 1,200 jobs for you in 60 days, with the resume tailored for each one. Australia is on its list of markets.
+
+That's 20 applications a day. The release makes a point of saying it isn't an AI tool.
+
+I can't be angry at anyone who buys it. If I'd sent a hundred careful applications and heard nothing, I'd start thinking about volume too.
+
+But put one of those through your process. If people really did the writing, your AI detector has nothing to find. The CV matches the ad because somebody was paid to make it match. The candidate may never have heard of you.
+
+So you ring on Thursday and there's a pause. "Sorry, which role was this?"
+
+Most of us would mark them down for that. I'm not sure it's fair. They could be very good at the job. They just haven't met it yet.
+
+I build AI interviewers, so I think a lot about the first minute where someone has to speak for themselves. My read is that an application now proves somebody, somewhere, pressed submit. You find out about interest later, when you ask.
+
+I'd take "why do you want to work here?" off the form for a start. Then open the first conversation with the parts people quit over. For a support worker job that's the actual suburbs, the pay and the weekend shifts. Let them say if they still want it, and only then ask about the work.
+
+Some will drop out right there, five minutes in. Fine by me.
+
+A person can run that conversation or an AI can, as long as a human reads the reasons before anyone gets a no.
+
+And go easy on the ones who forgot they applied. You probably can't name the last 200 people you turned down either.
+
+#Hiring #Recruiting #TalentAcquisition #AIinHiring #CandidateExperience
+
+**Format:** interview-room photograph
+**Buffer post id:** 6b33001ab998d6803b0e9e2e
+**dueAt:** 2026-12-29T04:14:00.000Z
+
+---
+
 ## 2026-12-28T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-show-them-the-guess, 00:35Z run, dueAt 2026-12-28T05:09:00.000Z). Nothing published this run.
