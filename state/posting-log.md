@@ -1,5 +1,42 @@
 # Posting log
 
+## 2026-12-30T00:35:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Wednesday, target 1, remaining 1. Ratios: ployo.ai link LOW (30% vs 33%), competitor naming LOW (30% vs 33%), others on target; both included here. Selected Scripps News on job seekers and employers returning to in-person job fairs (2026-12-29, WTKR copy fetched and read in full): a Denver attendee applying for about four months found a coordinator role he planned to apply for that night. The article does not say what the employer told him, and the post says so. Angle: capture the conversation at the table, do not send people home to an online form. Distinct from li-first-forty (12-22); the article's Greenhouse and Ashby figures are left out. The aged care open day is illustrative ("Picture"). Paradox job fair support, screening and scheduling confirmed on its events page this run. Ployo named with stats-pack 30,000+ and ployo.ai in the body. check_facts PASS. Image: care-worker, IMAGE_N=3, candidate 2 kept (all three clean). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: NeurIPS 2026 paper on resume-screening audits flipping with design choices (too close to li-same-score 12-16), DOJ dropping its Colorado AI law challenge (not fetched), Guardian/Reed on UK graduate ads (not fetched; entry-level covered 12-10/12-12).
+
+### li-job-fair-apply-online | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+If you meet a good candidate at a job fair and tell them to go home and apply online, you've wasted the trip for both of you.
+
+Job fairs are having a comeback. Scripps News ran a story this week from one in Denver, and I get the appeal. People are sick of applying into a void, and employers are sick of CVs that all sound the same.
+
+One man there had been applying for about four months. He turned up in person and found a coordinator role he liked. His plan was to apply for it that night.
+
+I don't know what was said at that table. But I'd bet a lot of employers do some version of this: five good minutes with a real person, then "it's all on our website." By Monday he's in the pile with everyone who clicked apply from the couch, and nobody remembers which one he was.
+
+I build AI video interviewers at Ployo (ployo.ai), 30,000+ interviews completed, so you might expect me to call job fairs a step backwards. I don't. I'd take those five minutes over a CV any day. I just want somebody to write them down.
+
+Picture an aged care provider with a table at a community open day. A support worker stops and explains how she gets a man with dementia to eat his lunch. That was the interview!
+
+So ask her two more questions, the same two you ask everyone. Put her answers next to her name. Book the next step before she walks off.
+
+Paradox, a competitor of ours, sells software for exactly this, with screening and scheduling at hiring events. You could also do it with a clipboard.
+
+Then think about who couldn't come, because they were on shift or had nobody to mind the kids. Give them the same questions by phone or video that week, and have a person read both sets of answers.
+
+And don't send that support worker home to fill in a form. She's standing right in front of you.
+
+#Hiring #Recruiting #TalentAcquisition #AIinHiring #AgedCare
+
+**Format:** care-worker photograph
+**Buffer post id:** 6b3451ac57756705bf83b826
+**dueAt:** 2026-12-30T04:56:00.000Z
+
+---
+
 ## 2026-12-29T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-someone-else-applied, 00:35Z run, dueAt 2026-12-29T04:14:00.000Z). Nothing published this run.
