@@ -1,5 +1,42 @@
 # Posting log
 
+## 2026-12-31T00:34:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Thursday, target 1, remaining 1. Ratios: ployo.ai link LOW (30% vs 33%), others on target; link included. Selected Seoul Metropolitan Government's civil service exam overhaul (announced 2026-12-30; Korea Times, Seoul Economic Daily and SBS all fetched and agree): online AI pre-interview for everyone who passes the Grade 7 written exam, no effect on pass/fail, used by interviewers to write tailored questions; it analyses answers, facial expressions, speech and attitude. Details and budget are still to be finalised before the June 2027 exam, so the post says "under the plan". HireVue dropping facial analysis (discontinued March 2020, announced January 2021) confirmed on SHRM, fetched. "We don't infer emotion or personality" matches ployo.ai ("We never infer emotion, mood or personality"), fetched. Support worker scene is illustrative ("Picture"). Angle: use the AI interview to prepare the human one. Distinct from bank-cheat-proof-interview (12-17). check_facts PASS. Image: recruiter-desk, IMAGE_N=3, candidate 2 kept (all three clean). No firstComment. Closed on a verdict. Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: Illinois draft AI notice rules (disclosure covered 12-09), Reed on UK graduate ads (entry-level covered 12-10/12-12), English-heavy hiring tests in South Africa (IOL 2026-11-21, older), Fortune/NACE entry-level hiring plans (not fetched).
+
+### li-cant-fail-anyone | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+The best AI interview I've read about this year can't fail anyone.
+
+Yesterday Seoul's city government announced a rebuild of its civil service exams to stop people cheating with AI. The metal detectors will get the headlines. I kept rereading a smaller item.
+
+Under the plan, if you pass the written paper for a Grade 7 job, you do an online AI interview before you meet the panel. The result doesn't count towards pass or fail. It goes to the people interviewing you, so they can write questions for you in particular.
+
+I build AI video interviewers at Ployo (ployo.ai), and I'd like to see a lot more of this.
+
+Most of the talk about AI interviews is about where to set the cutoff. I hear much less about what the hiring manager does with the interview afterwards. My guess is often nothing. She opens the calendar invite, skims the CV in the lift, and asks the candidate to walk her through their background. They did that on Tuesday, for the AI.
+
+Picture a support worker who tells the AI she once refused to give a client his medication. Then she runs out of time. A score turns that into a number. A decent note says "ask her why she refused," and now the manager has the best question of the day.
+
+There's one part of Seoul's plan I'd drop. The software will also read facial expressions and the way people speak. HireVue, a competitor of ours, took facial analysis out of its assessments years ago, and I think that was the right call. We don't infer emotion or personality either. Tell a panel someone "looked tense" and they'll spend half an hour finding tension.
+
+Give them what the candidate said, and where it got thin.
+
+If you've already bought an AI interviewer, try this on one role in January. Hide the score from the hiring manager. Send her the transcript and three things worth asking about. See if her interviews get better.
+
+If they don't, you were only ever buying a cutoff.
+
+#Hiring #AIinHiring #TalentAcquisition #Recruiting #InterviewDesign
+
+**Format:** recruiter-desk photograph
+**Buffer post id:** 6b35a314bb0f54f22d970f94
+**dueAt:** 2026-12-31T04:18:00.000Z
+
+---
+
 ## 2026-12-30T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-job-fair-apply-online, 00:35Z run, dueAt 2026-12-30T04:56:00.000Z). Nothing published this run.
