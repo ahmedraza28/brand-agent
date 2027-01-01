@@ -1,5 +1,48 @@
 # Posting log
 
+## 2027-01-01T08:37:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Friday, target 1, remaining 1 (no 00:3x run is logged for 2027-01-01, so this run carried the day's post). Ratios: ployo.ai link LOW (30% vs 33%), others on target; link included. Selected the iCIMS outage (HR Dive 2026-12-31, WhatJobs 2026-12-29 and iCIMS's own status page all fetched and agree): products taken offline 2026-12-17 after a security incident, first wave of access expected mid-week of January 4, 7 to 14 calendar days from there for all waves. David Brown (CEO, Hays North America) told HR Dive "Call them, don't email" for candidates who have accepted. Nothing is said about data exposure (iCIMS has not determined any) and the vendor is not criticised. "Thousands of employers" rests on iCIMS's fact sheet (at least 3,600 customers, via HR Dive). The care provider scene is illustrative ("Picture"). Angle: keep a weekly list of everyone you owe a call outside the hiring system, and ask every vendor, us included, how you get candidates out. No Ployo capability is claimed. check_facts first FAILED borrowed_opener because iCIMS was named in the first 400 chars; the draft was reordered so the builder position leads and the news follows, then PASS (warn borrowed_data_only). Image: hands-detail, IMAGE_N=3, candidate 1 kept (candidate 3 had an upside-down list). No firstComment. Closed on a question (previous three closed on verdicts). Window from tools/posting_window.py (second window 10:00-11:30 UTC, AEDT; the first had passed). Also considered: California ADMT rules taking effect today (covered 10-05), Colorado AI Act effective date (covered 12-08), CBC on a union call to regulate AI resume screening (not fetched), Fortune/NACE entry-level hiring plans (entry-level covered 12-10/12-12).
+
+### li-who-you-owe-a-call | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+Most hiring teams couldn't tell you who they owe a phone call if their ATS went dark this morning.
+
+That sounds hypothetical. For thousands of employers it has been the last two weeks.
+
+I build AI video interviewers at Ployo (ployo.ai), so I've been reading this one as a vendor. I'm not going to pile on. I can't think of a company in my industry this couldn't happen to, and we're on that list.
+
+On December 17 iCIMS took its hiring products offline after a security incident. Its status page now says the first customers should get access back around the middle of the week of January 4, in waves, and that the rest could take another 7 to 14 days.
+
+The part I keep thinking about is everyone who was halfway through on the 16th.
+
+Picture a care provider with nine support workers due to start on January 11. The offers went out through the system. So did the reference checks, and the note that one of them can't work Sundays. Then the login page stops loading, and the recruiter who knows the names is on leave until Monday.
+
+Those are nine people who turned down other work and have heard nothing since.
+
+David Brown, who runs Hays in North America, told HR Dive this week to call candidates who have accepted, not email them. I agree with him. But you can only call someone whose number you can find.
+
+So this is the job I'd give any hiring team in the first week back, whatever software they use.
+
+Every Friday, export one list. Everyone with an offer out or an interview booked, their phone number, and what you promised them. Save it somewhere that isn't the system it came from.
+
+Then ask every vendor you pay, me included: if you're down for three weeks, how do I get my candidates out?
+
+It's dull work. I'd still do it before the January ads go up.
+
+If your system stopped loading at 11am today, whose number would you need first, and where is it written down?
+
+#Hiring #TalentAcquisition #Recruiting #HRTech #CandidateExperience
+
+**Format:** hands-detail photograph
+**Buffer post id:** 6b37658357624d7ef7a2647f
+**dueAt:** 2027-01-01T11:09:00.000Z
+
+---
+
 ## 2026-12-31T08:31:00Z
 
 target-met: research_per_day=1, already 1 post today (li-cant-fail-anyone, 00:34Z run, dueAt 2026-12-31T04:18:00.000Z). Nothing published this run.
