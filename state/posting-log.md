@@ -1,5 +1,42 @@
 # Posting log
 
+## 2027-01-02T00:38:00Z
+
+spotlight: skipped (disabled). takes: skipped (disabled).
+
+Gate check: enabled, Saturday, target 1, remaining 1. Ratios: ployo.ai link LOW (30% vs 33%), others on target; link included. Selected Delaware HB 380 (amendments to the Delaware Personal Data Privacy Act, signed 2026-09-02, effective 2027-01-01; Ogletree, Fisher Phillips and the Future of Privacy Forum all fetched and agree): a controller that discloses a report used in an employment decision about a Delaware resident must contract the recipient to give notice of adverse action, describe the data relied on, give the controller's contact details and say a human review can be requested (where technically feasible); the controller answers access requests within 30 days with the data held, the sources of profiling data and every third party that received a report in the past 24 months; FCRA-compliant consumer reports are carved out. The post is marked as a builder's reading, not legal advice, and makes no claim that the law reaches Ployo or that Ployo already does any of this. The Wilmington warehouse applicant is illustrative ("Picture"). Angle: the vendor's name belongs on the rejection. Distinct from li-rejection-needs-a-reason (Colorado, 12-08), which was about the reason given, not who produced the report. check_facts PASS first run. Image: commute, IMAGE_N=3, candidate 1 kept (all three clean). firstComment with the FPF link was REJECTED by Buffer ("LinkedIn first comment requires a paid plan"); retried without it and it went through, so no source link is attached. Closed on a verdict (previous post closed on a question). Window from tools/posting_window.py (04:00-06:00 UTC, AEDT). Also considered: Express Employment/Harris Poll 2027 hiring forecast (CPA Practice Advisor 2027-01-01, opens on someone else's survey), Woolworths AI feedback to a teen (b2bnews repost of a March 2026 story, and would read as a dunk on a named competitor), Indeed Hiring Lab "Two Workforces" (2026-12-22, page would not load), Inc on the LinkedIn CEO and resumes (not found; resume covered 12-03).
+
+### li-name-on-the-score | LinkedIn | LIVE (customScheduled)
+
+**Text:**
+If software I built helped turn you down for a job, you should be able to find me. Right now you almost never can.
+
+I build AI video interviewers at Ployo (ployo.ai). A candidate does the interview, and what we hand the employer is a report on a person. When the no comes, it goes out under the employer's name. The vendor doesn't appear anywhere.
+
+Delaware started changing that on January 1.
+
+Amendments to its privacy law took effect that day, and I've been reading how employment lawyers explain them. I'm not a lawyer, so take this as a builder's reading. When a company supplies a report that feeds a hiring decision about a Delaware resident, its contract now has to bind the employer to four things if the answer is no. Tell the person. Describe the data the decision leaned on. Say who produced the report and how to reach them. Say they can ask for a human review.
+
+Then the candidate can write to the vendor. The vendor has 30 days to send back what it holds, where its profiling data came from, and every third party that received a report on that person in the last 24 months.
+
+Picture someone who applied for a warehouse shift in Wilmington and got a two-line rejection on a Tuesday. Until now, all she could do was reply to a noreply address. Now there's a second company she can ask, and it has a deadline.
+
+There are carve-outs. Background checks already covered by federal credit reporting law sit outside this, and the human review only applies where it's technically feasible. It's also one small state.
+
+I'd want it everywhere anyway. I think a lot of vendors, and I've had to ask this about us too, would struggle to list where one person's report went over 24 months.
+
+So open your rejection template this week and see whether it names the software. Then ask your vendor how long that letter would take them to answer.
+
+If nobody will put their name on a score, it shouldn't be deciding anything.
+
+#Hiring #AIinHiring #TalentAcquisition #HRTech #CandidateExperience
+
+**Format:** commute photograph
+**Buffer post id:** 6b3846957dc5efb2738699f0
+**dueAt:** 2027-01-02T05:34:00.000Z
+
+---
+
 ## 2027-01-01T08:37:00Z
 
 spotlight: skipped (disabled). takes: skipped (disabled).
